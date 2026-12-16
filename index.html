@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<style>:root{padding-block:env(safe-area-inset-top,0px) env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+<script>window.MTBW_SYNC={url:"https://ldvcbfawqpvymzgazygi.supabase.co",key:"sb_publishable_q3fzX4UcQV8M8Pvxhhzo9g_a6jsUhk9"}</script>
+<title>MTB Written Test Practice</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: an OMR answer sheet. The bubble grid is the navigation, the question is the page. */
+:root{--bg:#f3f6f6;--sheet:#fff;--ink:#14242b;--soft:#52666d;--line:#cfdadb;--accent:#0b6b70;--tint:#dcecec;--on:#fff;--good:#1c7a3e;--goodbg:#e0f2e6;--bad:#b3261e;--badbg:#fbe6e4;--warn:#8a5a00;--warnbg:#fbf0d6;
+--head:"Schibsted Grotesk","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f191d;--sheet:#172429;--ink:#e6eff0;--soft:#9db1b6;--line:#2f4148;--accent:#5cc3c4;--tint:#1c3a3d;--on:#07191b;--good:#6fd394;--goodbg:#16321f;--bad:#ff9a90;--badbg:#3b1c1a;--warn:#f0c566;--warnbg:#37290c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f191d;--sheet:#172429;--ink:#e6eff0;--soft:#9db1b6;--line:#2f4148;--accent:#5cc3c4;--tint:#1c3a3d;--on:#07191b;--good:#6fd394;--goodbg:#16321f;--bad:#ff9a90;--badbg:#3b1c1a;--warn:#f0c566;--warnbg:#37290c;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body)}
+#app{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 64px}
+h1,h2,h3{font-family:var(--head);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,5vw,44px);font-weight:800;letter-spacing:-.02em}h2{font-size:23px;font-weight:700}h3{font-size:17px;font-weight:700}
+p{margin:0;max-width:65ch}a{color:var(--accent)}
+button{font:500 15px/1.3 var(--body);color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:9px 15px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--accent)}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.pri{background:var(--accent);border-color:var(--accent);color:var(--on);font-weight:600}
+.stack{display:grid;gap:28px}.tight{display:grid;gap:10px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.sp{justify-content:space-between}
+.soft{color:var(--soft)}.small{font-size:14px}.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.plist{display:grid;border-top:1px solid var(--line)}
+.pitem{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 18px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.pitem>*{min-width:0}.best{min-width:88px;text-align:right}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}.plan>div{background:var(--tint);padding:14px 16px;border-radius:6px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.clock{font:600 23px/1 var(--mono);font-variant-numeric:tabular-nums}.clock.low{color:var(--bad)}
+.exam{display:grid;grid-template-columns:minmax(0,1fr) 262px;gap:32px;padding-top:20px}
+.sheet{align-self:start;position:sticky;top:78px;background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:14px;max-height:calc(100vh - 100px);overflow:auto}
+.sec{display:grid;gap:7px;padding-block:8px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:6px}
+.bub{width:34px;height:34px;padding:0;border-radius:50%;font:500 12px/1 var(--mono);border:1.5px solid var(--accent);color:var(--accent);background:none;justify-self:center}
+.bub.on{background:var(--accent);color:var(--on)}.bub.mk{border-color:var(--warn);color:var(--warn);border-style:dashed;border-width:2px}.bub.on.mk{background:var(--warn);color:var(--bg)}.bub.cur{outline:2px solid var(--ink);outline-offset:2px}
+.ctx{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:14px 16px;white-space:pre-line;font-size:15px;max-height:290px;overflow:auto}
+.q{font-size:18.5px;font-weight:500;white-space:pre-line;line-height:1.5;overflow-wrap:anywhere}.q u{text-decoration-thickness:2px;text-underline-offset:3px}
+.opts{display:grid;gap:8px}.opt{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:center;text-align:left;background:var(--sheet);padding:11px 14px;font-weight:400;font-size:16px;overflow-wrap:anywhere}
+.opt i{font:600 13px/27px var(--mono);width:30px;height:30px;text-align:center;border:1.5px solid var(--accent);color:var(--accent);border-radius:50%}
+.opt.on{border-color:var(--accent);background:var(--tint)}.opt.on i{background:var(--accent);color:var(--on)}
+.opt.ok{border-color:var(--good);background:var(--goodbg)}.opt.ok i{border-color:var(--good);background:var(--good);color:var(--bg)}
+.opt.no{border-color:var(--bad);background:var(--badbg)}.opt.no i{border-color:var(--bad);background:var(--bad);color:var(--bg)}
+.box{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:16px}
+.dialog{background:var(--warnbg);color:var(--ink);border-radius:6px;padding:14px 16px}
+.score{display:flex;flex-wrap:wrap;gap:8px 36px;align-items:end}.score b{font:700 44px/1 var(--head);font-variant-numeric:tabular-nums}.score div{display:grid;gap:4px}
+.score .m{font-size:26px}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:middle}th{font-weight:500;color:var(--soft);font-size:13.5px}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.meter{height:9px;border-radius:5px;background:var(--tint);min-width:80px;overflow:hidden}.meter span{display:block;height:100%;background:var(--accent)}
+.card{display:grid;gap:13px;padding-block:22px;border-bottom:1px solid var(--line)}
+.chip{font-size:13px;padding:2px 9px;border-radius:99px;background:var(--tint)}.chip.no{background:var(--badbg);color:var(--bad)}.chip.ok{background:var(--goodbg);color:var(--good)}.chip.sk{background:var(--warnbg);color:var(--warn)}
+.sol{display:grid;gap:16px}.ask{display:grid;gap:10px}.cpbox{width:100%;min-height:180px;font:13px/1.45 var(--mono);color:inherit;background:transparent;border:1px solid var(--line);border-radius:6px;padding:10px}.ansl{font-size:17px}.walk{display:grid;gap:12px}.walk>p{max-width:none}.step{display:grid;gap:5px;padding-left:14px;border-left:2px solid var(--line)}.step h4{margin:0 0 2px;font:600 15.5px/1.3 var(--body)}.step p{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.tick{color:var(--good);font-weight:700}.why{color:var(--bad)}
+.str{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;background:var(--tint);border-radius:6px;padding:14px 16px;font-size:15px}.str h3{grid-column:1/-1}.str b{display:block;font-weight:600}
+input{font:400 16px/1.4 var(--body);width:100%;background:var(--sheet);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+textarea.essay{font:400 16px/1.6 var(--body);min-height:300px;padding:12px 14px}textarea{font:13px/1.4 var(--mono);width:100%;background:var(--sheet);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px;overflow-wrap:anywhere}
+.tabs button[aria-pressed="true"]{background:var(--tint);border-color:var(--accent)}
+details{border-bottom:1px solid var(--line);padding-block:10px}summary{cursor:pointer;font-weight:500}
+details .str{margin-top:10px}
+@media (max-width:800px){.exam{grid-template-columns:minmax(0,1fr);gap:22px}.sheet{position:static;max-height:none}.str{grid-template-columns:minmax(0,1fr)}.pitem{grid-template-columns:minmax(0,1fr) auto}.best{grid-column:1;grid-row:2;text-align:left}.pitem button{grid-row:1/3;grid-column:2}}
+@media (prefers-reduced-motion:no-preference){.opt,.bub{transition:background-color .12s,border-color .12s}}
+</style>
+</head>
+<body>
+<div id="app"><p>Loading the question bank…</p></div>
+<script>
+(async()=>{
+const app=document.getElementById('app');
+let QS,META;
+try{const [a,b]=await Promise.all([fetch('questions.json'),fetch('meta.json')]);if(!a.ok||!b.ok)throw 0;QS=Object.fromEntries((await a.json()).map(q=>[q.id,q]));META=await b.json()}
+catch(e){app.innerHTML='<p>The question bank did not load. Check your connection and reload the page.</p>';return}
+const T=META.types,P=Object.fromEntries(META.papers.map(p=>[p.id,p]));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const FR={'1/2':'½','1/3':'⅓','2/3':'⅔','1/4':'¼','3/4':'¾'};
+const nice=s=>String(s).replace(/(\d) (1\/2|1\/3|2\/3|1\/4|3\/4)(?![\d\/])/g,(m,a,b)=>a+FR[b]);
+const plain=s=>nice(s).replace(/\{(.*?)\}/g,'$1');
+function chatText(q,a){const ln=["I'm preparing for the Mutual Trust Bank (MTB) Management Trainee Officer written test. I'm confused about this practice question. Please explain it simply, step by step, and then answer my follow-up questions.",''];
+ if(q.g)ln.push(q.g.startsWith('rc')?'Passage:':'Rules:',plain(META.groups[q.g]),'');
+ ln.push(`Question (${T[q.type].name}):`,plain(q.q),'');q.o.forEach((o,i)=>ln.push(`${'ABCDE'[i]}) ${plain(o)}`));ln.push('');
+ ln.push(a==null?'I did not answer it.':a===q.k?`I chose ${'ABCDE'[a]}, which is correct, but I want to understand it better.`:`I chose ${'ABCDE'[a]}: ${plain(q.o[a])}`);
+ ln.push(`The answer key says ${'ABCDE'[q.k]}: ${plain(q.o[q.k])}`);if(a!=null&&a!==q.k&&q.w[a])ln.push(`The site's reason ${'ABCDE'[a]} is wrong: ${plain(q.w[a])}`);
+ ln.push('',"The site's solution:");if(q.tr)ln.push('Trick: '+plain(q.tr));
+ q.sol.forEach(([t,ls],i)=>{ln.push(`Step ${i+1}: ${plain(t)}`);ls.forEach(l=>ln.push('- '+plain(l)))});
+ ln.push('','If you think the answer key is wrong, say so and explain why.','','My question: ');return ln.join('\n')}
+async function copyText(s){try{if(navigator.clipboard&&isSecureContext){await navigator.clipboard.writeText(s);return true}}catch(e){}
+ const t=document.createElement('textarea');t.value=s;t.setAttribute('readonly','');t.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok}
+app.addEventListener('click',async e=>{const b=e.target.closest('[data-cp]');if(!b)return;const q=QS[b.dataset.cp];if(!q)return;
+ const a=b.dataset.a===''?null:+b.dataset.a,s=chatText(q,a),box=b.closest('.ask'),st=box.querySelector('[role=status]');box.querySelector('textarea')?.remove();
+ if(await copyText(s)){st.textContent='Copied. Paste it into Claude, ChatGPT or Gemini and type your question at the end.'}
+ else{st.textContent='Your browser blocked copying. Select the text below and copy it.';const t=document.createElement('textarea');t.className='cpbox';t.readOnly=true;t.value=s;box.appendChild(t);t.focus();t.select()}});
+const qh=s=>esc(nice(s)).replace(/\(([A-E])\) \{(.*?)\}/g,'<span class="mono">($1)</span> <u>$2</u>').replace(/\{(.*?)\}/g,'<u>$1</u>');
+let mem={};
+const get=(k,d)=>{try{const v=localStorage.getItem('mtbw_'+k);return v?JSON.parse(v):(k in mem?mem[k]:d)}catch(e){return k in mem?mem[k]:d}};
+let saving=true;
+const put=(k,v,quiet)=>{mem[k]=v;try{localStorage.setItem('mtbw_'+k,JSON.stringify(v));saving=true}catch(e){saving=false}
+ if(!quiet){if(k==='live')put('liveU',Date.now(),1);dirty()}};
+put('check',1,1);
+const keep=()=>{try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(e){}};
+function backup(){const u=new TextEncoder().encode(JSON.stringify({v:1,hist:get('hist',[]),miss:get('miss',[])}));let b='';u.forEach(x=>b+=String.fromCharCode(x));return 'MTW1.'+btoa(b)}
+function restore(code){let d;try{if(!code.startsWith('MTW1.'))return null;d=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code.slice(5).replace(/\s+/g,'')),c=>c.charCodeAt(0))))}catch(e){return null}
+ if(!d||!Array.isArray(d.hist)||!Array.isArray(d.miss))return null;
+ const old=get('hist',[]),seen=new Set(old.map(hkey)),add=[];
+ d.hist.forEach(x=>{const h=cleanHist(x);if(h&&!seen.has(hkey(h))){add.push(h);seen.add(hkey(h))}});
+ put('hist',[...old,...add].sort((a,b)=>a.when-b.when).slice(-200));
+ saveMiss([...new Set([...get('miss',[]),...d.miss.filter(i=>Object.hasOwn(QS,i))])]);return add.length}
+const ids=p=>p.secs.flatMap(s=>s.ids),fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const L='ABCDE';let tick=null,keyh=null,onhide=null;
+const clear=()=>{clearInterval(tick);tick=null;if(keyh)removeEventListener('keydown',keyh);keyh=null;if(onhide)removeEventListener('pagehide',onhide);onhide=null;scrollTo(0,0)};
+function grade(p,ans){let r=0,w=0,s=0;ids(p).forEach(i=>{const a=ans[i];if(a==null)s++;else if(a===QS[i].k)r++;else w++});return{r,w,s,n:p.n,net:r-w*.25}}
+const num=x=>Number.isInteger(x)?x:x.toFixed(2);
+function strat(t){const x=T[t];return `<div class="str"><h3>Strategy: ${x.name} <span class="soft small">(aim for ${x.t} s)</span></h3><div><b>How to recognise it</b>${esc(x.spot)}</div><div><b>How to approach it</b>${esc(x.how)}</div><div><b>The usual trap</b>${esc(x.trap)}</div><div><b>When to skip</b>${esc(x.skip)}</div></div>`}
+
+function home(){clear();view='home';inExam=false;
+ const cur=get('live',null),hist=get('hist',[]),mis=get('miss',[]);
+ const item=p=>{const h=hist.filter(x=>x.p===p.id);const b=h.length?Math.max(...h.map(x=>x.r)):null;return `<div class="pitem"><div><b>${p.name}</b><div class="soft small">${p.note} · ${p.n} questions · ${p.mins} minutes${p.neg?' · −0.25':''}</div></div><div class="best mono small">${b==null?'<span class="soft">Not tried</span>':'Best '+b+'/'+p.n}</div><button data-p="${p.id}" id="start-${p.id}">${h.length?'Retake':'Start'}</button></div>`};
+ const list=g=>`<div class="plist">${META.papers.filter(p=>p.group===g).map(item).join('')}</div>`;
+ app.innerHTML=`<div class="stack"><header class="tight"><h1>MTB Written Test Practice</h1><p>For the Mutual Trust Bank MTO written test on Thursday 18 December 2026. It is expected to run 1 hour 30 minutes: an MCQ part first (40 to 50 minutes), then a written part (40 to 50 minutes) with 3 maths problems and an argument or focus essay. Your written answers are marked only if you pass the MCQ part.</p><p class="soft small">This pattern comes from a coaching-group admin's post, not from MTB. Follow the instructions on the day.</p></header>
+ ${cur&&P[cur.p]?`<div class="dialog row sp"><span>You left <b>${P[cur.p].name}</b> unfinished. Its clock is still running.</span><button class="pri" id="resume">Continue</button></div>`:''}
+ <section class="tight"><h2>Until Thursday</h2><div class="plan"><div><b>Tue 16 Dec</b><br>Written sets 1 to 3. The 2016 past paper (MCQ). Read every solution you got wrong.</div><div><b>Wed 17 Dec</b><br>Written sets 4 to 6. Similar practice questions. Write two focus pieces and one bank letter.</div><div><b>Thu 18 Dec, morning</b><br>Look over the interest formulas, the letter layout and your mistakes. No new topics.</div></div></section>
+ <section class="tight"><h2>Written test sets</h2><p class="soft small">45 minutes each: 3 maths problems and 1 writing task, like the real written part. Work on paper, then open each solution.</p><div class="plist">${META.sets.map(t=>{const w=META.writing.find(x=>x.id===t.w),ms=t.m.map(id=>META.wm.find(m=>m.id===id).topic);return `<div class="pitem"><div><b>Written set ${t.n}</b><div class="soft small">${esc(ms.join(' · '))} · ${esc(w.kind)}: ${esc(w.title)}</div></div><div></div><button data-wt="${t.n}">Open</button></div>`}).join('')}</div></section>
+ <section class="tight"><h2>MCQ practice</h2><p class="soft small">The past MTB questions from the posts you shared, with a fresh step-by-step solution for each, then new questions of the same kinds.</p>${list('past')}${list('sim')}</section>
+ <section class="tight"><h2>Banks for extra practice</h2><div class="row"><button id="mbank">All ${META.wm.length} written maths problems</button><button id="wbank">All ${META.writing.length} writing tasks</button></div></section>
+ <section class="tight"><h2>Your mistakes</h2><div class="row sp"><p>${mis.length?`${mis.length} question${mis.length>1?'s':''} to fix. A question leaves this list when you get it right.`:'Questions you miss will collect here for untimed practice.'}</p><button id="drill" ${mis.length?'':'disabled'}>Practise mistakes</button></div></section>
+ ${accountBox()}
+ <section class="tight"><h2>Your progress</h2>${saving?`<p class="soft small">Saved in this browser after every answer and as you write.${CFG&&sess()?' Also saved to your account.':' Clearing browser data or using a private window removes it.'}</p>`:`<p class="dialog"><b>This browser is not saving your progress.</b> Leave private browsing or allow site data, then reload. Until then, closing the page loses your scores.</p>`}
+ ${hist.length?`<div class="plist">${[...hist].reverse().map(h=>`<div class="pitem"><div><b>${P[h.p]?P[h.p].name:''}</b><div class="soft small">${new Date(h.when).toLocaleString([],{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</div></div><div class="best mono small">${h.r}/${P[h.p]?P[h.p].n:''}</div><button data-h="${hist.indexOf(h)}">Open result</button></div>`).join('')}</div>`:'<p>Finished papers will be listed here.</p>'}
+ <details id="bk"><summary>Back up or move to another device</summary><div class="tight" style="padding-top:12px"><p class="small soft">Copy the code and keep it, for example in a message to yourself. Paste it here on another device and restore. It adds to what is already there. An unfinished paper is not included.</p><div class="row"><button id="bcopy" ${hist.length||mis.length?'':'disabled'}>Copy backup code</button></div><label class="small" for="bcode">Backup code</label><textarea id="bcode" rows="3" spellcheck="false" autocomplete="off"></textarea><div class="row"><button id="brest">Restore</button><span id="bmsg" class="small" role="status"></span></div></div></details></section>
+ <section class="row"><button id="guide">Strategy for every question type</button><button id="about">How these papers were made</button></section></div>`;
+ app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>brief(P[b.dataset.p]));app.querySelectorAll('[data-wt]').forEach(b=>b.onclick=()=>wtest(+b.dataset.wt));document.getElementById('mbank').onclick=mbank;document.getElementById('wbank').onclick=()=>wbank();
+ if(cur&&P[cur.p])document.getElementById('resume').onclick=()=>exam(cur);
+ app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>result(hist[+b.dataset.h]));
+ accountWire();
+ const bc=document.getElementById('bcode'),bm=document.getElementById('bmsg');
+ document.getElementById('bcopy').onclick=async()=>{const c=backup();try{await navigator.clipboard.writeText(c);bm.textContent='Backup code copied.'}catch(e){bc.value=c;bc.focus();bc.select();bm.textContent='Copy the selected code.'}};
+ document.getElementById('brest').onclick=()=>{const n=restore(bc.value.trim());if(n==null){bm.textContent='That code is not complete. Copy the whole code and paste it again.';return}home();document.getElementById('bk').open=true;document.getElementById('bmsg').textContent=n+' result'+(n===1?'':'s')+' added.'};
+ document.getElementById('drill').onclick=drill;document.getElementById('guide').onclick=guide;document.getElementById('about').onclick=about}
+
+function brief(p){clear();view='brief';const cur=get('live',null);
+ app.innerHTML=`<div class="stack"><div><button id="back">All papers</button></div><h1>${p.name}</h1><div class="tbl"><table><tr><th>Section</th><th class="n">Questions</th></tr>${p.secs.map(s=>`<tr><td>${s.name}</td><td class="n">${s.ids.length}</td></tr>`).join('')}<tr><td><b>Total, in ${p.mins} minutes</b></td><td class="n"><b>${p.n}</b></td></tr></table></div>
+ <div class="tight"><p>You have about <b>${Math.round(p.mins*60/p.n)} seconds</b> a question. Go through once taking the quick marks, mark the slow ones, then come back.</p><p>MTB has not said whether wrong answers cost marks. Your result shows the score both ways. Follow the instructions on the day.</p><p class="soft">Keys: A to E or 1 to 5 answer, arrows move, M marks. The clock keeps running if you leave the page.</p>${cur?'<p class="why">Starting this discards your unfinished paper.</p>':''}</div><div><button class="pri" id="go">Start the clock</button></div></div>`;
+ document.getElementById('back').onclick=home;
+ document.getElementById('go').onclick=()=>{keep();const l={p:p.id,end:Date.now()+p.mins*60000,ans:{},mk:{},t:{},at:0};put('live',l);exam(l)}}
+
+function exam(live){clear();view='exam';inExam=true;const p=P[live.p],all=ids(p);let since=Date.now(),ask=false;
+ const left=()=>(live.end-Date.now())/1000;
+ const bank=()=>{const n=Math.min(Date.now(),live.end);const id=all[live.at];live.t[id]=(live.t[id]||0)+Math.max(0,n-since)/1000;since=Date.now();put('live',live)};
+ const go=i=>{if(i<0||i>=all.length)return;bank();live.at=i;put('live',live);ask=false;draw();scrollTo(0,0)};
+ const finish=()=>{bank();inExam=false;Object.keys(live.t).forEach(i=>live.t[i]=Math.round(live.t[i]*10)/10);put('live',null);const g=grade(p,live.ans);const used=Math.min(p.mins*60,p.mins*60-left());
+  const h={k:p.id+':'+(live.end-p.mins*60000),p:p.id,when:Math.min(Date.now(),live.end),ans:live.ans,t:live.t,used,r:g.r,w:g.w,s:g.s};const hist=get('hist',[]).filter(x=>hkey(x)!==h.k);hist.push(h);put('hist',hist.slice(-200));
+  const m=new Set(get('miss',[])),missed=all.filter(i=>live.ans[i]!==QS[i].k);all.forEach(i=>m.delete(i));missed.forEach(i=>m.add(i));saveMiss([...m],missed);result(h)};
+ function draw(){const id=all[live.at],q=QS[id],sec=p.secs.find(s=>s.ids.includes(id)),un=all.filter(i=>live.ans[i]==null).length;
+  app.innerHTML=`<div class="bar row sp"><div><b>${p.name}</b> <span class="soft small">${sec.name}</span></div><div class="row"><span class="clock" id="clock" role="timer"></span><button class="pri" id="submit">Submit</button></div></div>
+  ${ask?`<div class="dialog row sp" role="alertdialog"><span>Submit now? ${un?un+' unanswered, with '+fmt(left())+' left.':'Every question is answered.'}</span><span class="row"><button id="no">Keep working</button><button class="pri" id="yes">Submit paper</button></span></div>`:''}
+  <div class="exam"><main class="tight" style="gap:18px;align-content:start;min-width:0"><div class="row sp"><span class="mono soft">Question ${live.at+1} of ${all.length}</span><button id="mark" aria-pressed="${!!live.mk[id]}">${live.mk[id]?'Marked for review':'Mark for review'}</button></div>
+  ${q.g?`<div class="ctx">${esc(META.groups[q.g])}</div>`:''}<div class="q">${qh(q.q)}</div>
+  <div class="opts">${q.o.map((o,i)=>`<button class="opt ${live.ans[id]===i?'on':''}" data-o="${i}" aria-pressed="${live.ans[id]===i}"><i>${L[i]}</i><span>${esc(nice(o))}</span></button>`).join('')}</div>
+  <div class="row sp"><button id="prev" ${live.at?'':'disabled'}>Previous</button><button id="clr" ${live.ans[id]==null?'disabled':''}>Clear answer</button><button class="pri" id="next" ${live.at<all.length-1?'':'disabled'}>Next</button></div></main>
+  <aside class="sheet" aria-label="Answer sheet">${p.secs.map(s=>`<div class="sec"><span class="small soft">${s.name}</span><div class="grid">${s.ids.map(i=>{const k=all.indexOf(i);return `<button class="bub ${live.ans[i]!=null?'on':''} ${live.mk[i]?'mk':''} ${k===live.at?'cur':''}" data-k="${k}" aria-label="Question ${k+1}${live.ans[i]!=null?', answered':''}${live.mk[i]?', marked':''}">${k+1}</button>`}).join('')}</div></div>`).join('')}<p class="small soft">Filled: answered. Dashed: marked for review.</p></aside></div>`;
+  const $=i=>document.getElementById(i);
+  app.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{live.ans[id]=+b.dataset.o;bank();draw()});
+  app.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>go(+b.dataset.k));
+  $('prev').onclick=()=>go(live.at-1);$('next').onclick=()=>go(live.at+1);$('clr').onclick=()=>{delete live.ans[id];bank();draw()};
+  $('mark').onclick=()=>{live.mk[id]?delete live.mk[id]:live.mk[id]=1;bank();draw()};
+  $('submit').onclick=()=>{ask=true;draw();scrollTo(0,0)};if(ask){$('no').onclick=()=>{ask=false;draw()};$('yes').onclick=finish}
+  time()}
+ function time(){const s=left();if(s<=0){clearInterval(tick);finish();return}const c=document.getElementById('clock');if(c){c.textContent=fmt(s);c.classList.toggle('low',s<300)}}
+ keyh=e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key.toLowerCase(),i='abcde'.indexOf(k)>=0?'abcde'.indexOf(k):'12345'.indexOf(k);
+  if(k.length===1&&i>=0){live.ans[all[live.at]]=i;bank();draw()}else if(k==='arrowright')go(live.at+1);else if(k==='arrowleft')go(live.at-1);else if(k==='m')document.getElementById('mark').click()};
+ addEventListener('keydown',keyh);onhide=bank;addEventListener('pagehide',onhide);
+ if(left()<=0){finish();return}
+ draw();tick=setInterval(time,500)}
+
+function rev(q,a,t){const st=a==null?['sk','Not answered']:a===q.k?['ok','Correct']:['no','Wrong'];
+ return `<article class="card"><div class="row"><span class="chip ${st[0]}">${st[1]}</span><span class="chip">${T[q.type].name}</span>${t!=null?`<span class="small soft mono">${fmt(t)} spent, aim ${fmt(T[q.type].t)}</span>`:''}</div>
+ ${q.g?`<details><summary>Show the ${q.g.startsWith('rc')?'passage':'rules'}</summary><div class="ctx">${esc(META.groups[q.g])}</div></details>`:''}<div class="q">${qh(q.q)}</div>
+ <div class="opts">${q.o.map((o,i)=>`<div class="opt box ${i===q.k?'ok':i===a?'no':''}"><i>${L[i]}</i><span>${esc(nice(o))}</span></div>`).join('')}</div>
+ <div class="sol"><p class="ansl">Correct answer: <b>${esc(nice(q.o[q.k]))}</b> (Option ${L[q.k]})</p>${a!=null&&a!==q.k?`<div><h3>Why ${L[a]} is wrong</h3><p class="why">${esc(nice(q.w[a]))}</p></div>`:''}
+ <div class="walk"><h3>Step-by-step solution</h3>${q.tr?`<p>The trick: <b>${esc(nice(q.tr))}</b></p>`:''}${q.sol.map(([t,ls],i)=>`<div class="step"><h4>Step ${i+1}: ${esc(nice(t))}</h4>${ls.map(l=>`<p>${esc(nice(l))}</p>`).join('')}</div>`).join('')}<p class="ansl">Answer: <b>${esc(nice(q.o[q.k]))}</b> <span class="tick" aria-hidden="true">✓</span></p>${q.src?`<p class="small"><a href="${esc(q.src)}">Source</a></p>`:''}</div><div class="ask"><div class="row"><button data-cp="${q.id}" data-a="${a==null?'':a}">Copy for a chatbot</button><span class="small soft" role="status"></span></div></div>${a===q.k?'':strat(q.type)}</div></article>`}
+
+function result(h){clear();view='result';inExam=false;const p=P[h.p],all=ids(p),g=grade(p,h.ans),att=g.r+g.w;let f=g.w?'no':g.s?'sk':'all';
+ const secs=p.secs.map(s=>{const r=s.ids.filter(i=>h.ans[i]===QS[i].k).length,t=s.ids.reduce((a,i)=>a+(h.t[i]||0),0);return{n:s.name,r,c:s.ids.length,t}});
+ const ty={};all.forEach(i=>{const q=QS[i],x=ty[q.type]=ty[q.type]||{r:0,c:0,t:0};x.c++;x.t+=h.t[i]||0;if(h.ans[i]===q.k)x.r++});
+ const weak=Object.entries(ty).filter(([,x])=>x.r<x.c).sort((a,b)=>(b[1].c-b[1].r)-(a[1].c-a[1].r)).slice(0,6);
+ const slow=all.filter(i=>(h.t[i]||0)>1.5*T[QS[i].type].t),sw=slow.filter(i=>h.ans[i]!==QS[i].k);
+ const head=p.neg?g.net:g.r;
+ const adv=[];if(g.s>p.n*.15)adv.push(`You left ${g.s} blank. Take the quick questions first, then return to the marked ones.`);
+ if(att&&g.w/att>.35)adv.push(`${g.w} of your ${att} answers were wrong. Slow down on the types listed below before adding speed.`);
+ if(sw.length>2)adv.push(`${sw.length} slow questions earned nothing and took ${fmt(sw.reduce((a,i)=>a+h.t[i],0))}. Use the skip rule for those types.`);
+ secs.forEach(s=>{const pc=Math.round(100*s.r/s.c);if(pc<50)adv.push(`${s.n} is at ${pc}%. Lift this section first: the MCQ part must be passed before your written answers are marked.`)});
+ if(!adv.length)adv.push(g.r===p.n?'Every answer is correct.':'Your pace and accuracy are in balance. Work on the types listed below.');
+ app.innerHTML=`<div class="stack"><div><button id="back">All papers</button></div><header class="tight"><h1>${p.name}: your result</h1></header>
+ <div class="score"><div><b>${num(head)}<span class="m soft"> / ${p.n}</span></b><span class="soft small">${p.neg?'Score with −0.25':'Score, no negative marking'}</span></div><div><b class="m">${p.neg?g.r:num(g.net)}</b><span class="soft small">${p.neg?'Score without penalty':'Score if −0.25 applies'}</span></div><div><b class="m">${att?Math.round(100*g.r/att):0}%</b><span class="soft small">Accuracy on ${att} answered</span></div><div><b class="m">${fmt(h.used)}</b><span class="soft small">of ${p.mins}:00 used</span></div></div>
+ <p class="row"><span class="chip ok">${g.r} correct</span><span class="chip no">${g.w} wrong</span><span class="chip sk">${g.s} not answered</span></p>${p.wr?`<div class="dialog row sp"><span><b>Part II: Writing.</b> In the real test you now have 30 minutes for two writing tasks.</span><button class="pri" id="towr">Open writing set ${p.wr}</button></div>`:''}
+ <section class="tight"><h2>What to change</h2>${adv.map(a=>`<p>${a}</p>`).join('')}</section>
+ <section class="tight"><h2>By section</h2><p class="soft small">The MCQ pass mark is not published. Aim for at least 60 percent in every section.</p><div class="tbl"><table><tr><th>Section</th><th class="n">Correct</th><th style="width:30%"></th><th class="n">Time per question</th></tr>${secs.map(s=>`<tr><td>${s.n}</td><td class="n">${s.r}/${s.c} (${Math.round(100*s.r/s.c)}%)</td><td><div class="meter"><span style="width:${100*s.r/s.c}%"></span></div></td><td class="n">${fmt(s.t/s.c)}</td></tr>`).join('')}</table></div></section>
+ ${weak.length?`<section class="tight"><h2>Types that cost you most</h2><div class="tbl"><table><tr><th>Type</th><th class="n">Correct</th><th class="n">Your pace</th><th class="n">Aim</th></tr>${weak.map(([k,x])=>`<tr><td>${T[k].name}</td><td class="n">${x.r}/${x.c}</td><td class="n">${fmt(x.t/x.c)}</td><td class="n">${fmt(T[k].t)}</td></tr>`).join('')}</table></div></section>`:''}
+ <section><div class="row sp"><h2>Solutions</h2><div class="row tabs" id="tabs"></div></div><div id="rev"></div></section></div>`;
+ document.getElementById('back').onclick=home;if(p.wr)document.getElementById('towr').onclick=()=>wset(p.wr);
+ const F={no:['Wrong',i=>h.ans[i]!=null&&h.ans[i]!==QS[i].k],sk:['Not answered',i=>h.ans[i]==null],slow:['Slow but correct',i=>h.ans[i]===QS[i].k&&slow.includes(i)],all:['All',()=>true]};
+ const show=()=>{document.getElementById('tabs').innerHTML=Object.entries(F).map(([k,[n,fn]])=>`<button data-f="${k}" aria-pressed="${k===f}">${n} ${all.filter(fn).length}</button>`).join('');
+  const l=all.filter(F[f][1]);document.getElementById('rev').innerHTML=l.length?l.map(i=>rev(QS[i],h.ans[i],h.t[i]||0)).join(''):'<p class="soft" style="padding-block:20px">Nothing here.</p>';
+  app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{f=b.dataset.f;show()})};show()}
+
+function drill(){clear();view='drill';let list=get('miss',[]).filter(i=>QS[i]);let n=0,a=null;
+ const draw=()=>{if(n>=list.length){const m=get('miss',[]).length;app.innerHTML=`<div class="stack"><h1>Practice done</h1><p>${m?m+' still to fix.':'No mistakes left.'}</p><div><button class="pri" id="back">All papers</button></div></div>`;document.getElementById('back').onclick=home;return}
+  const q=QS[list[n]];
+  app.innerHTML=`<div class="stack"><div class="row sp"><button id="back">All papers</button><span class="mono soft">${n+1} of ${list.length}</span></div>${a==null?`<div class="tight" style="gap:18px"><div class="row"><span class="chip">${T[q.type].name}</span></div>${q.g?`<div class="ctx">${esc(META.groups[q.g])}</div>`:''}<div class="q">${qh(q.q)}</div><div class="opts">${q.o.map((o,i)=>`<button class="opt" data-o="${i}"><i>${L[i]}</i><span>${esc(nice(o))}</span></button>`).join('')}</div></div>`:rev(q,a)+`<div><button class="pri" id="next">Next</button></div>`}</div>`;
+  document.getElementById('back').onclick=home;
+  app.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{a=+b.dataset.o;if(a===q.k)saveMiss(get('miss',[]).filter(i=>i!==q.id));draw()});
+  if(a!=null)document.getElementById('next').onclick=()=>{n++;a=null;draw();scrollTo(0,0)}};draw()}
+
+function guide(){clear();view='guide';const G=[['English','e_'],['Mathematics','m_'],['Finance','fin'],['Intelligence & Analytical','iq,a_,order,seat']];
+ app.innerHTML=`<div class="stack"><div><button id="back">All papers</button></div><header class="tight"><h1>Strategy</h1><p>MCQ part: take the quick questions first and mark the slow ones. Pass the MCQ part first, or the written part is not marked.</p><p>Written maths: write "Let ...", then "ATQ" (according to the question) and each step on its own line. Underline the final answer. Show the formula before numbers: examiners give marks for method.</p><p>Writing: plan for 3 minutes, write 250 to 350 words, use headings in a focus or essay, and leave 2 minutes to check.</p></header>${G.map(([n,pre])=>`<section class="tight"><h2>${n}</h2><div>${Object.keys(T).filter(k=>pre.split(',').some(x=>k.startsWith(x))).map(k=>`<details><summary>${T[k].name}</summary>${strat(k)}</details>`).join('')}</div></section>`).join('')}</div>`;
+ document.getElementById('back').onclick=home}
+
+function about(){clear();view='about';
+ app.innerHTML=`<div class="stack"><div><button id="back">All papers</button></div><h1>How this practice was made</h1>
+ <section class="tight"><h2>Where the questions come from</h2><p>The past questions are from MTB's 2016 Probationary Officer paper and 2017 Management Trainee paper (maths and intelligence), as printed in a coaching book and shared in the posts you sent. Every solution here is newly written. Where the book's printed answer is wrong, the solution says so: the bond question (a call provision, not a put), the cineplex count (4 schedules, not 2) and "assurance of help".</p><p>The written-test tasks include MTB's 2016 and 2018 written questions (translation, paragraph from given words, bank letters, report, essays) and the focus list from a coaching-group post for 2026. The written maths problems are new, on the chapters the post names: interest, distance, percentage, mixture, time and work. Every maths answer is checked by a calculation.</p></section>
+ <section class="tight"><h2>What is known about 18 December</h2><p>From the post by the admin of the Career With Sampriti group (14 December): the test lasts 1 hour 30 minutes, with an MCQ part of 40 or 50 minutes followed by a written part of 50 or 40 minutes. The written part has 3 maths problems, one or two of them repeats of IBA written maths from 2021 to 2026, plus an argument or a focus. IBA is the likely question setter. MTB has not published any of this.</p></section>
+ <section class="tight"><h2>Limits</h2><p>This page is private to you. Progress stays in this browser. The chatbot's mark for your writing is a guide, not MTB's marking.</p></section></div>`;
+ document.getElementById('back').onclick=home}
+const WR=()=>get('wr',{});const wcount=t=>(t.trim().match(/\S+/g)||[]).length;
+function saved(id){return (WR()[id]||[''])[0]}
+function taskCard(w){const t=saved(w.id),tr=w.kind==='Translation';return `<section class="tight box"><div class="row"><span class="chip">${esc(w.kind)}</span><span class="small soft">${esc(w.src)}</span></div><h2>${esc(w.title)}</h2><p style="font-size:17.5px;white-space:pre-line">${esc(w.task)}</p>
+ <details><summary>${tr?'Show the model translation':'How to plan it'}</summary><div class="tight" style="padding-top:10px">${tr?`<p>${esc(w.plan[0].replace(/^Model answer: /,''))}</p>`:`<ol>${w.plan.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`}<p><b>Every ${esc(w.kind.toLowerCase())}</b></p><ul>${(META.gen[w.kind]||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></details>
+ <label class="small soft" for="t-${w.id}">Your answer</label><textarea class="essay" id="t-${w.id}" data-save="${w.id}" spellcheck="true">${esc(t)}</textarea>
+ <span class="small soft mono" id="c-${w.id}">${wcount(t)} words</span>
+ <div class="ask"><div class="row"><button data-wcopy="${w.id}">Copy for a chatbot to mark</button><span class="small soft" role="status"></span></div></div></section>`}
+function mathCard(m,i){const t=saved(m.id);return `<section class="tight box"><div class="row"><span class="chip">${esc(m.topic)}</span>${i?`<span class="small soft">Problem ${i}</span>`:''}</div><p class="q">${esc(nice(m.q))}</p>
+ <label class="small soft" for="t-${m.id}">Your working and answer (or work on paper)</label><textarea class="essay" style="min-height:140px" id="t-${m.id}" data-save="${m.id}">${esc(t)}</textarea>
+ <div class="row"><button data-show="${m.id}">Show the solution</button><button data-mcopy="${m.id}">Copy for a chatbot to check</button><span class="small soft" role="status"></span></div>
+ <div class="walk" id="s-${m.id}" hidden><h3>Step-by-step solution</h3><p>The trick: <b>${esc(nice(m.tr))}</b></p>${m.st.map(([h,ls],k)=>`<div class="step"><h4>Step ${k+1}: ${esc(nice(h))}</h4>${ls.map(l=>`<p>${esc(nice(l))}</p>`).join('')}</div>`).join('')}<p class="ansl">Answer: <b>${esc(nice(m.a))}</b> <span class="tick" aria-hidden="true">✓</span></p></div></section>`}
+function wireCards(){const $=i=>document.getElementById(i),tmr={};
+ app.querySelectorAll('[data-save]').forEach(a=>a.oninput=()=>{const id=a.dataset.save,c=$('c-'+id);if(c)c.textContent=wcount(a.value)+' words';clearTimeout(tmr[id]);tmr[id]=setTimeout(()=>{const o={...WR()};o[id]=[a.value.slice(0,20000),Date.now()];put('wr',o)},500)});
+ app.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{const d=$('s-'+b.dataset.show);d.hidden=!d.hidden;b.textContent=d.hidden?'Show the solution':'Hide the solution'});
+ const cp=async(b,s)=>{const box=b.parentElement,st=box.querySelector('[role=status]');box.parentElement.querySelector('.cpbox')?.remove();if(await copyText(s))st.textContent='Copied. Paste it into Claude, ChatGPT or Gemini.';else{st.textContent='Your browser blocked copying. Select the text below and copy it.';const x=document.createElement('textarea');x.className='cpbox';x.readOnly=true;x.value=s;box.after(x);x.focus();x.select()}};
+ app.querySelectorAll('[data-wcopy]').forEach(b=>b.onclick=()=>{const w=META.writing.find(x=>x.id===b.dataset.wcopy),t=$('t-'+w.id).value;cp(b,["I'm preparing for the Mutual Trust Bank (MTB) MTO written test in Bangladesh. Please mark my answer like a strict examiner. The task is from: "+w.src+".","","Give separate comments on: (1) how well it answers the task, with ideas and examples, (2) organisation, (3) grammar and sentence accuracy, (4) vocabulary and style. Give a mark out of 15 for a letter or paragraph, out of 20 for a translation, or out of 25 for an essay, argument or report.","Then list my 3 most important mistakes with corrected versions, and show one improved paragraph.","","Task ("+w.kind+"): "+w.task,"","My answer ("+wcount(t)+" words):",t.trim()||"(empty)"].join('\n'))});
+ app.querySelectorAll('[data-mcopy]').forEach(b=>b.onclick=()=>{const m=META.wm.find(x=>x.id===b.dataset.mcopy),t=$('t-'+m.id).value;cp(b,["I'm preparing for the Mutual Trust Bank (MTB) MTO written test. Here is a written maths problem, my working, and the model solution. Check my working step by step, point out any mistake, and say how many marks out of 10 an examiner would give my method and answer.","","Problem: "+m.q,"","My working:",t.trim()||"(empty)","","Model answer: "+m.a,"Model solution:",...m.st.flatMap(([h,ls])=>[h+':',...ls.map(l=>'- '+l)])].join('\n'))})}
+function wtest(n){clear();view='wtest';const set=META.sets.find(x=>x.n===n),ms=set.m.map(id=>META.wm.find(m=>m.id===id)),w=META.writing.find(x=>x.id===set.w);let end=get('wend',{})[n]||null,tm=null;
+ app.innerHTML=`<div class="stack"><div class="row sp"><button id="back">All papers</button><div class="row"><span class="clock" id="wclock" role="timer"></span><button id="wtimer"></button></div></div>
+ <header class="tight"><h1>Written set ${n}</h1><p>45 minutes: 3 maths problems (about 8 minutes each) and 1 writing task (about 20 minutes). Write each maths step as you would on the answer sheet, then open the solution and compare.</p></header>
+ ${ms.map((m,i)=>mathCard(m,i+1)).join('')}${taskCard(w)}</div>`;
+ const $=i=>document.getElementById(i);$('back').onclick=()=>{clearInterval(tm);home()};wireCards();
+ const draw=()=>{const c=$('wclock'),b=$('wtimer');if(!c)return clearInterval(tm);if(!end){c.textContent='45:00';c.classList.remove('low');b.textContent='Start the 45-minute timer';return}const l=(end-Date.now())/1000;c.textContent=l>0?fmt(l):'Time is up';c.classList.toggle('low',l<300);b.textContent='Reset timer'};
+ $('wtimer').onclick=()=>{const e=get('wend',{});if(end){end=null;delete e[n]}else{end=Date.now()+45*60000;e[n]=end}put('wend',e,1);draw()};draw();tm=setInterval(draw,1000)}
+function mbank(){clear();view='mbank';const T=[...new Set(META.wm.map(m=>m.topic))];
+ app.innerHTML=`<div class="stack"><div><button id="back">All papers</button></div><header class="tight"><h1>Written maths</h1><p>All ${META.wm.length} problems, grouped by chapter. Solve each on paper first.</p></header>${T.map(t=>`<section class="tight"><h2>${esc(t)}</h2>${META.wm.filter(m=>m.topic===t).map(m=>mathCard(m,0)).join('')}</section>`).join('')}</div>`;
+ document.getElementById('back').onclick=home;wireCards()}
+function wbank(id){clear();view='wbank';const K=['Argument','Focus','Essay','Report','Letter','Paragraph','Translation'];
+ if(id){const w=META.writing.find(x=>x.id===id);app.innerHTML=`<div class="stack"><div><button id="back">All writing tasks</button></div>${taskCard(w)}</div>`;document.getElementById('back').onclick=()=>wbank();wireCards();return}
+ app.innerHTML=`<div class="stack"><div><button id="back">All papers</button></div><header class="tight"><h1>Writing tasks</h1><p>MTB's past written questions, the 2026 focus list, and translation practice with model answers.</p></header>${K.map(k=>{const ws=META.writing.filter(w=>w.kind===k);return ws.length?`<section class="tight"><h2>${k}</h2><div class="plist">${ws.map(w=>`<div class="pitem"><div><b>${esc(w.title)}</b><div class="soft small">${esc(w.src)}</div></div><div class="best mono small">${saved(w.id).trim()?wcount(saved(w.id))+' words':''}</div><button data-wopen="${w.id}">Open</button></div>`).join('')}</div></section>`:''}).join('')}</div>`;
+ document.getElementById('back').onclick=home;app.querySelectorAll('[data-wopen]').forEach(b=>b.onclick=()=>wbank(b.dataset.wopen))}
+// ---------- account and sync (active only where window.MTBW_SYNC is set)
+const CFG=window.MTBW_SYNC||null;let view='',inExam=false,note='',syncing=null,again=false,timer=null,drop=0;
+const sess=()=>get('sess',null);
+const hkey=h=>h.k||h.p+':'+h.when;
+const stable=v=>Array.isArray(v)?'['+v.map(stable).join()+']':v&&typeof v==='object'?'{'+Object.keys(v).sort().filter(k=>v[k]!==undefined).map(k=>JSON.stringify(k)+':'+stable(v[k])).join()+'}':JSON.stringify(v);
+const cleanAns=(p,a)=>{const o={};ids(p).forEach(i=>{const x=(a||{})[i];if(Number.isInteger(x)&&x>=0&&x<5)o[i]=x});return o};
+const cleanT=(p,t)=>{const o={};ids(p).forEach(i=>{const x=(t||{})[i];if(Number.isFinite(x)&&x>=0)o[i]=Math.round(x*10)/10});return o};
+function cleanHist(h){if(!h||!Object.hasOwn(P,h.p)||!Number.isFinite(h.when))return null;const p=P[h.p],ans=cleanAns(p,h.ans),g=grade(p,ans);const o={p:h.p,when:h.when,ans,t:cleanT(p,h.t),used:Number.isFinite(h.used)?Math.round(h.used):0,r:g.r,w:g.w,s:g.s};if(typeof h.k==='string'&&h.k.length<40)o.k=h.k;return o}
+function cleanLive(l){if(!l||!Object.hasOwn(P,l.p)||!Number.isFinite(l.end))return null;const p=P[l.p],mk={};ids(p).forEach(i=>{if((l.mk||{})[i])mk[i]=1});return{p:l.p,end:l.end,ans:cleanAns(p,l.ans),mk,t:cleanT(p,l.t),at:Number.isInteger(l.at)&&l.at>=0&&l.at<p.n?l.at:0}}
+function clean(d){d=d&&typeof d==='object'?d:{};const mt={};Object.entries(d.mt||{}).forEach(([i,v])=>{if(Object.hasOwn(QS,i)&&Array.isArray(v)&&Number.isFinite(v[1]))mt[i]=[v[0]?1:0,v[1]]});
+ const wr={},WI=new Set([...META.writing.map(w=>w.id),...META.wm.map(m=>m.id)]);Object.entries(d.wr||{}).forEach(([i,v])=>{if(WI.has(i)&&Array.isArray(v)&&typeof v[0]==='string'&&Number.isFinite(v[1]))wr[i]=[v[0].slice(0,20000),v[1]]});
+ return{hist:(Array.isArray(d.hist)?d.hist:[]).map(cleanHist).filter(Boolean),mt,live:cleanLive(d.live),liveU:Number.isFinite(d.liveU)?d.liveU:0,wr}}
+function local(){const mt={...get('mt',{})},h=get('hist',[]),last=h.length?h[h.length-1].when:1;get('miss',[]).forEach(i=>{if(!mt[i])mt[i]=[1,last]});return clean({hist:h,mt,live:get('live',null),liveU:get('liveU',0),wr:get('wr',{})})}
+function merge(a,b){const m=new Map();[...b.hist,...a.hist].forEach(h=>m.set(hkey(h),h));const mt={...a.mt};Object.entries(b.mt).forEach(([i,v])=>{if(!mt[i]||v[1]>mt[i][1])mt[i]=v});
+ const wr={...a.wr};Object.entries(b.wr).forEach(([i,v])=>{if(!wr[i]||v[1]>wr[i][1])wr[i]=v});
+ const useB=b.liveU>a.liveU&&!inExam;return{hist:[...m.values()].sort((x,y)=>x.when-y.when).slice(-200),mt,live:useB?b.live:a.live,liveU:useB?b.liveU:a.liveU,wr}}
+function apply(d){put('wr',d.wr,1);put('hist',d.hist,1);put('mt',d.mt,1);put('miss',Object.keys(d.mt).filter(i=>d.mt[i][0]),1);put('liveU',d.liveU,1);put('live',d.live,1)}
+function saveMiss(list,touched){const now=Date.now(),mt={...local().mt},set=new Set(list);Object.keys(mt).forEach(i=>{if(mt[i][0]&&!set.has(i))mt[i]=[0,now]});list.forEach(i=>{if(!mt[i]||!mt[i][0]||(touched||[]).includes(i))mt[i]=[1,now]});put('mt',mt,1);put('miss',list)}
+async function api(path,opt={},token){const r=await fetch(CFG.url+path,{...opt,headers:{apikey:CFG.key,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{}),...(opt.headers||{})}});let j=null;try{j=await r.json()}catch(e){}
+ if(!r.ok){const e=new Error('api');e.status=r.status;e.code=(j&&(j.error_code||j.code||j.error))||'';throw e}return j}
+const setSess=j=>put('sess',j&&{a:j.access_token,r:j.refresh_token,x:Date.now()+(j.expires_in||3600)*1000,id:j.user.id,email:j.user.email},1);
+async function token(){let s=sess();if(!s)return null;if(s.x-Date.now()>60000)return s.a;
+ try{const j=await api('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:JSON.stringify({refresh_token:s.r})});if(sess()&&sess().id===j.user.id)setSess(j);return j.access_token}
+ catch(e){const n=sess();if(n&&n.r!==s.r&&n.x-Date.now()>60000)return n.a;if(e.status===400||e.status===401||e.status===403){put('sess',null,1);note='You were signed out. Sign in to sync again.'}throw e}}
+function dirty(){if(!CFG||!sess())return;clearTimeout(timer);timer=setTimeout(sync,inExam?4000:800)}
+function sync(){if(!CFG||!sess())return Promise.resolve(false);if(syncing){again=true;return syncing}
+ syncing=(async()=>{let ok=false;try{for(let n=0;n<4;n++){const s=sess();if(!s)return false;const t=await token(),gen=drop;
+   const rows=await api('/rest/v1/mtbw_progress?select=data,rev',{},t);if(gen!==drop||!sess()||sess().id!==s.id)return false;
+   const own=get('owner',null),mine=own&&own!==s.id?clean({}):local(),row=rows[0],theirs=clean(row&&row.data);
+   const before=stable(mine),m=merge(mine,theirs),now=stable(m);if(before!==now||own!==s.id){put('owner',s.id,1);apply(m);if(view==='home'&&before!==now)home()}
+   if(row&&now===stable(theirs)){ok=true;break}
+   let done;if(row)done=(await api('/rest/v1/mtbw_progress?user_id=eq.'+s.id+'&rev=eq.'+row.rev,{method:'PATCH',headers:{Prefer:'return=representation'},body:JSON.stringify({data:m,rev:row.rev+1,updated_at:new Date().toISOString()})},t)).length===1;
+   else try{await api('/rest/v1/mtbw_progress',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify({data:m})},t);done=true}catch(e){if(e.status!==409)throw e;done=false}
+   if(done){ok=true;break}}
+  if(!ok)timer=setTimeout(sync,30000);note=ok?'Synced at '+new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+'.':'Not synced yet. It will retry.'}
+ catch(e){if(sess()){clearTimeout(timer);timer=setTimeout(sync,30000)}if(sess())note=navigator.onLine===false?'You are offline. Saved on this device, and it will sync when you reconnect.':'Could not reach your account. Saved on this device, and it will retry.'}
+ finally{syncing=null;const el=document.getElementById('snote');if(el)el.textContent=note;if(again){again=false;dirty()}}return ok})();return syncing}
+const AE={invalid_credentials:'That email and password do not match.',email_not_confirmed:'Confirm your email first. Check your inbox for the link.',user_already_exists:'That email already has an account. Sign in instead.',email_exists:'That email already has an account. Sign in instead.',weak_password:'Choose a longer password with letters and numbers.',email_address_not_authorized:'Sign-up emails cannot reach this address yet. Ask the site owner.',over_email_send_rate_limit:'Too many emails were sent. Wait an hour and try again.',over_request_rate_limit:'Too many tries. Wait a few minutes.',same_password:'Use a password different from the old one.',email_address_invalid:'Check the email address.',validation_failed:'Check the email address.',signup_disabled:'New accounts are closed.'};
+const aerr=e=>e.status?(AE[e.code]||'That did not work. Try again in a minute.'):'No connection. Check your internet and try again.';
+const here=()=>encodeURIComponent(location.origin+location.pathname);
+function account(recover){clear();view='account';inExam=false;
+ app.innerHTML=`<div class="stack"><div><button id="back">All papers</button></div><h1>${recover?'Choose a new password':'Sign in to sync'}</h1>${recover?'':'<p>Your papers, scores, mistakes and writing follow you to any device. Results already on this device are added to your account.</p>'}
+ <form id="af" class="tight" style="max-width:420px">${recover?'':'<label for="aemail">Email</label><input id="aemail" type="email" autocomplete="username" required>'}<label for="apass">${recover?'New password':'Password'} <span class="soft small">at least 8 characters</span></label><input id="apass" type="password" minlength="8" autocomplete="${recover?'new-password':'current-password'}" required>
+ <div class="row"><button class="pri" id="ain" type="submit">${recover?'Save password':'Sign in'}</button>${recover?'':'<button id="anew" type="button">Create account</button><button id="aforgot" type="button">Forgot password</button>'}</div><p id="amsg" role="status"></p></form>
+ ${recover?'':'<p class="soft small">Your email and results are stored in this site\'s database. Use a password you do not use anywhere else. The site owner can see your email and results, but not your password.</p>'}</div>`;
+ const $=i=>document.getElementById(i),msg=t=>{const m=$('amsg');if(m)m.textContent=t},busy=b=>app.querySelectorAll('#af button').forEach(x=>x.disabled=b);
+ const creds=()=>({email:$('aemail').value.trim(),password:$('apass').value});
+ $('back').onclick=home;
+ $('af').onsubmit=async e=>{e.preventDefault();busy(true);msg('');
+  try{if(recover){await api('/auth/v1/user',{method:'PUT',body:JSON.stringify({password:$('apass').value})},recover);note='';account();document.getElementById('amsg').textContent='Password changed. Sign in with it.';return}
+   const j=await api('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify(creds())});setSess(j);note='Syncing…';home();sync()}
+  catch(x){msg(aerr(x));busy(false)}};
+ if(recover)return;
+ $('anew').onclick=async()=>{if(!$('af').reportValidity())return;busy(true);msg('');
+  try{const j=await api('/auth/v1/signup?redirect_to='+here(),{method:'POST',body:JSON.stringify(creds())});
+   if(j.access_token){setSess(j);note='Syncing…';home();sync();return}
+   msg('Check your email for a confirmation link, then sign in here. If you already have an account, just sign in.')}
+  catch(x){msg(aerr(x))}busy(false)};
+ $('aforgot').onclick=async()=>{if(!$('aemail').reportValidity())return;busy(true);
+  try{await api('/auth/v1/recover?redirect_to='+here(),{method:'POST',body:JSON.stringify({email:$('aemail').value.trim()})});msg('If that email has an account, a reset link is on its way.')}catch(x){msg(aerr(x))}busy(false)}}
+async function signout(force){if(!force&&syncing)await syncing;const ok=force||await sync();if(!ok){const b=document.getElementById('sout'),n=document.getElementById('snote');if(!b)return;n.textContent='Your latest progress has not reached your account. Signing out now removes it from this device.';b.textContent='Sign out anyway';b.onclick=()=>signout(true);return}
+ const s=sess();drop++;clearTimeout(timer);if(s)api('/auth/v1/logout?scope=local',{method:'POST'},s.a).catch(()=>{});
+ ['sess','owner','hist','mt','miss','live','liveU','wr','wend'].forEach(k=>{delete mem[k];try{localStorage.removeItem('mtbw_'+k)}catch(e){}});note='';home()}
+function accountBox(){if(!CFG)return'';const s=sess();return `<section class="tight"><h2>Account</h2><div class="row sp">${s?`<div><b style="overflow-wrap:anywhere">${esc(s.email)}</b><div class="soft small" id="snote" role="status">${esc(note)}</div></div><div class="row"><button id="snow">Sync now</button><button id="sout">Sign out</button></div>`:`<p>${note?esc(note):'Sign in to keep the same progress on your phone and laptop.'}</p><button class="pri" id="sin">Sign in or create account</button>`}</div></section>`}
+function accountWire(){if(!CFG)return;const $=i=>document.getElementById(i);if($('sin'))$('sin').onclick=()=>account();if($('snow'))$('snow').onclick=()=>{$('snote').textContent='Syncing…';sync()};if($('sout'))$('sout').onclick=()=>{$('snote').textContent='Saving to your account…';signout()}}
+function bootSync(){if(!CFG)return false;const h=new URLSearchParams(location.hash.slice(1));if(h.has('access_token')||h.has('error')){const ty=h.get('type'),tk=h.get('access_token');history.replaceState(null,'',location.pathname);
+  if(ty==='recovery'&&tk){account(tk);return true}
+  account();document.getElementById('amsg').textContent=tk?'Email confirmed. Sign in to start syncing.':'That link has expired or was already used. Sign in, or ask for a new link.';return true}
+ return false}
+addEventListener('online',dirty);document.addEventListener('visibilitychange',()=>{if(CFG&&sess()){if(document.visibilityState==='hidden'){clearTimeout(timer);sync()}else if(!inExam)sync()}});
+// ---------- end account and sync
+if(!bootSync()){home();sync()}
+})();
+</script>
+
+</body>
+</html>

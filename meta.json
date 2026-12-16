@@ -1,0 +1,1826 @@
+{
+"papers": [
+{
+"id": "p16",
+"name": "MTB 2016 past paper",
+"group": "past",
+"mins": 45,
+"neg": 0,
+"n": 55,
+"secs": [
+{
+"name": "English",
+"ids": [
+"p16-36",
+"p16-37",
+"p16-38",
+"p16-39",
+"p16-40",
+"p16-41",
+"p16-42",
+"p16-43",
+"p16-44",
+"p16-45",
+"p16-46",
+"p16-47",
+"p16-48",
+"p16-49",
+"p16-50",
+"p16-51",
+"p16-52",
+"p16-53",
+"p16-54",
+"p16-55"
+]
+},
+{
+"name": "Mathematics",
+"ids": [
+"p16-06",
+"p16-07",
+"p16-08",
+"p16-09",
+"p16-10",
+"p16-11",
+"p16-12",
+"p16-13",
+"p16-14",
+"p16-15",
+"p16-22",
+"p16-23"
+]
+},
+{
+"name": "Finance",
+"ids": [
+"p16-16",
+"p16-17",
+"p16-18",
+"p16-19",
+"p16-20",
+"p16-21",
+"p16-24",
+"p16-25"
+]
+},
+{
+"name": "Intelligence & Analytical",
+"ids": [
+"p16-01",
+"p16-02",
+"p16-03",
+"p16-04",
+"p16-05",
+"p16-26",
+"p16-27",
+"p16-28",
+"p16-29",
+"p16-30",
+"p16-31",
+"p16-32",
+"p16-33",
+"p16-34",
+"p16-35"
+]
+}
+],
+"note": "Probationary Officer, all MCQs"
+},
+{
+"id": "p17",
+"name": "MTB 2017 maths and intelligence",
+"group": "past",
+"mins": 25,
+"neg": 0,
+"n": 30,
+"secs": [
+{
+"name": "English",
+"ids": [
+"p17-14",
+"p17-15"
+]
+},
+{
+"name": "Mathematics",
+"ids": [
+"p17-16",
+"p17-17",
+"p17-18",
+"p17-19",
+"p17-20",
+"p17-21",
+"p17-22",
+"p17-23",
+"p17-24",
+"p17-25",
+"p17-26",
+"p17-27",
+"p17-28",
+"p17-29",
+"p17-30",
+"p17-37",
+"p17-38"
+]
+},
+{
+"name": "Intelligence & Analytical",
+"ids": [
+"p17-31",
+"p17-32",
+"p17-33",
+"p17-34",
+"p17-35",
+"p17-36",
+"p17-39",
+"p17-40",
+"p17-41",
+"p17-43",
+"p17-44"
+]
+}
+],
+"note": "Management Trainee, Q14-44"
+},
+{
+"id": "sim",
+"name": "Similar practice questions",
+"group": "sim",
+"mins": 40,
+"neg": 0,
+"n": 42,
+"secs": [
+{
+"name": "English",
+"ids": [
+"s-31",
+"s-32",
+"s-33",
+"s-34",
+"s-35",
+"s-36",
+"s-37",
+"s-38"
+]
+},
+{
+"name": "Mathematics",
+"ids": [
+"s-05",
+"s-06",
+"s-07",
+"s-08",
+"s-09",
+"s-10",
+"s-11",
+"s-12",
+"s-13",
+"s-14",
+"s-19",
+"s-25",
+"s-26",
+"s-27",
+"s-28",
+"s-29",
+"s-30"
+]
+},
+{
+"name": "Finance",
+"ids": [
+"s-15",
+"s-16",
+"s-17",
+"s-18",
+"s-20"
+]
+},
+{
+"name": "Intelligence & Analytical",
+"ids": [
+"s-01",
+"s-02",
+"s-03",
+"s-04",
+"s-21",
+"s-41",
+"s-42",
+"s-22",
+"s-23",
+"s-24",
+"s-39",
+"s-40"
+]
+}
+],
+"note": "New questions modelled on the past papers"
+}
+],
+"groups": {
+"car16": "In an exhibition, seven cars of different companies, Cadillac, Ambassador, Fiat, Maruti, Mercedes, Bedford and Fargo, are standing in a row facing east.\n\n1. Cadillac is next to the right of Fargo.\n\n2. Fargo is fourth to the right of Fiat.\n\n3. Maruti is between Ambassador and Bedford.\n\n4. Fiat, which is third to the left of Ambassador, is at one end.",
+"cine16": "The manager of a cineplex will show six movies, M, N, P, Q, R and S, one a day from Monday to Saturday.\n\n• M must be shown earlier in the week than R.\n\n• P must be shown on Tuesday.\n\n• Q must be shown on the day immediately before or immediately after the day N is shown.",
+"memo17": "In an office there are exactly seven employees: N, P, Q, R, S, T and U. Employees can pass memoranda only as follows:\n\n• Memoranda can be passed in either direction between P and Q, between R and U, and between S and T.\n\n• Memoranda can be passed only from N to S, from Q to R, from S to P, from U to N and from U to Q.\n\nA memorandum can travel along a route through several employees.",
+"shelf": "Seven files, A, B, C, D, E, F and G, are kept in a row of seven boxes numbered 1 to 7 from left to right.\n\n1. G is next to the right of F.\n\n2. F is fourth to the right of B.\n\n3. D is between C and E.\n\n4. B, which is third to the left of E, is at one end."
+},
+"types": {
+"e_tc": {
+"name": "Text completion",
+"t": 50,
+"spot": "A sentence with one or two blanks and five words or word pairs.",
+"how": "Cover the options. Find the clue word (although, because, so ... that, far from) and predict the blank in your own words. Then match. With two blanks, fix the easier blank first and cross out every pair that fails it.",
+"trap": "Picking a word that sounds clever but agrees with the clue when the sentence needs a contrast.",
+"skip": "If two words are unknown, cross out the pairs whose other half fails, then guess."
+},
+"e_iu": {
+"name": "Word used incorrectly",
+"t": 60,
+"spot": "Three sentences (I, II, III) share one underlined word. You choose which use is wrong.",
+"how": "The word is usually confused with a look-alike: affect/effect, eminent/imminent, flout/flaunt. Say what the word really means, then test each sentence. Mark each sentence right or wrong before reading the options.",
+"trap": "Forgetting that \"No error\" and \"I, II and III\" are real answers.",
+"skip": "If you do not know the word, move on. These cannot be worked out."
+},
+"e_vocab": {
+"name": "Vocabulary and analogy",
+"t": 30,
+"spot": "One word in capitals with five options, or a pair like WORD : WORD.",
+"how": "Synonym or antonym: define the word first, decide the target meaning, then match. Analogy: make a short sentence for the first pair and test each option with it, in the same order.",
+"trap": "Look-alike words (eminent for imminent), and a synonym placed in an antonym question.",
+"skip": "Unknown word: use roots (bene = good, mal = bad, ambi = both), remove two options, then guess."
+},
+"e_err": {
+"name": "Error detection",
+"t": 40,
+"spot": "A sentence with four underlined parts (A to D) and E for no error.",
+"how": "Check in a fixed order: subject-verb agreement, tense, pronoun case, fixed pairs (hardly ... when), prepositions, comparatives, parallel lists. Read the sentence once without the extra phrases between the subject and the verb.",
+"trap": "Choosing what sounds odd rather than what breaks a rule, and never choosing \"No error\" even when it is right.",
+"skip": "If nothing jumps out after one pass, choose E only if every part passes your checklist."
+},
+"e_sc": {
+"name": "Sentence correction",
+"t": 50,
+"spot": "An underlined part to replace. Option A repeats the original.",
+"how": "Find the error first, then cross out every option that keeps it. Among the rest, pick the shortest one that is correct and keeps the meaning.",
+"trap": "Choosing an option that fixes one error but adds another, or changes the meaning.",
+"skip": "If two options survive, read each in the full sentence once and choose."
+},
+"e_rc": {
+"name": "Reading comprehension",
+"t": 75,
+"spot": "A long passage followed by several questions.",
+"how": "Read the first and last sentences of each paragraph closely and the middle quickly. For each question, find the line that proves the answer before choosing. For I, II, III questions, test each statement against a sentence.",
+"trap": "Options that are true in real life but not stated, and options that overstate (all, never, always).",
+"skip": "Do the detail questions first, then the main idea, then inference."
+},
+"e_misc": {
+"name": "Idioms, rewrites and corrections",
+"t": 35,
+"spot": "An idiom to explain or complete, a sentence to rewrite from a new start, or a \"which correction\" question.",
+"how": "Idioms: picture the original scene. Rewrites: keep the meaning and apply the new pattern (despite + noun, unless = if not, too ... to). Corrections: name the rule broken.",
+"trap": "Reading an idiom literally, and forgetting that \"No correction is required\" can be right.",
+"skip": "Unknown idiom: remove the literal readings and guess."
+},
+"m_pct": {
+"name": "Percentages, profit and averages",
+"t": 75,
+"spot": "Percent of a percent, profit and loss, discounts, interest, averages.",
+"how": "Invent easy numbers: price 100, 100 students, 100 voters. Write each change as a multiplier (up 20% = × 1.2). Turn averages into totals.",
+"trap": "Adding percentages that sit on different bases, and taking a percent of the wrong total.",
+"skip": "If the setup needs more than three steps and you are stuck, mark it and return."
+},
+"m_ratio": {
+"name": "Ratio, mixture and ages",
+"t": 70,
+"spot": "Ratios, mixtures, partnership, ages now and later.",
+"how": "Write each quantity as parts of k. Fix the part that does not change (the water, the gap between ages). For mixtures, use distances from the target strength.",
+"trap": "Treating a ratio of values as a ratio of numbers, or adding years to only one person.",
+"skip": "Test the options: put each back into the question."
+},
+"m_work": {
+"name": "Work and rates",
+"t": 75,
+"spot": "Workers, machines, pipes, jobs finished together or in shifts.",
+"how": "Make the job a number of units that every time divides, then work in units per day. Count food or fuel in person-days.",
+"trap": "Adding times instead of rates, and forgetting outlets are negative.",
+"skip": "Alternate-day questions: work in two-day blocks and check the last block by hand."
+},
+"m_speed": {
+"name": "Speed, distance and time",
+"t": 80,
+"spot": "Trains, boats, races, average speed, breaks.",
+"how": "Distance = speed × time. Opposite directions add speeds. Equal distances: average speed = 2ab/(a + b). Use fractions of the route when no distance is given.",
+"trap": "Averaging two speeds directly, and mixing km/h with metres and seconds.",
+"skip": "Long schedule questions: compute one cycle (move + break) and multiply."
+},
+"m_num": {
+"name": "Number properties",
+"t": 70,
+"spot": "Remainders, divisibility, parity, digits, trailing zeros, must-be-true with I, II, III.",
+"how": "Replace numbers by their remainders. Test small cases: one odd and one even, one positive and one negative. Count trailing zeros as pairs of 2 and 5.",
+"trap": "Testing only one easy number for a \"must be true\" question.",
+"skip": "If no pattern appears after testing three small cases, mark it and move on."
+},
+"m_alg": {
+"name": "Algebra and inequalities",
+"t": 65,
+"spot": "Equations, identities (x + 1/x), indices, surds, inequalities, functions.",
+"how": "Look for an identity before expanding. Write powers in one base. For inequalities, find where each factor is zero and test a point in each interval.",
+"trap": "Flipping or not flipping the inequality sign, and dividing by a variable that could be negative.",
+"skip": "Put each option back into the equation."
+},
+"m_geo": {
+"name": "Geometry and coordinates",
+"t": 80,
+"spot": "Areas, circles and chords, triangles, solids, lines on a grid.",
+"how": "Draw it. Split odd shapes into rectangles, triangles and sectors. Chords: drop a perpendicular from the centre. Melting or pouring keeps the volume.",
+"trap": "Using the diameter as the radius, and forgetting that a border adds 2w to each side.",
+"skip": "If the figure is not given and you cannot draw it in 20 seconds, mark it."
+},
+"m_prob": {
+"name": "Counting, probability and sets",
+"t": 75,
+"spot": "Codes, committees, arrangements, at least one, Venn diagrams.",
+"how": "Place the fixed items first. For \"at least one\", use 1 - none. For sets, total = A + B - both + neither; for three sets, start from the centre.",
+"trap": "Counting arrangements when order does not matter, and forgetting to divide by repeated letters.",
+"skip": "List small cases by hand if the formula is unclear."
+},
+"m_ds": {
+"name": "Data sufficiency",
+"t": 60,
+"spot": "A question with statements I and II, and five fixed options from Only I to Cannot be determined.",
+"how": "Test I alone, then II alone, then both together only if neither works alone. You do not need the final number, only whether one answer is fixed.",
+"trap": "Solving fully when you only need to know if you could, and forgetting negatives and fractions.",
+"skip": "Always test with an awkward number (negative, fraction, zero) before saying a statement is enough."
+},
+"a_cr": {
+"name": "Critical reasoning",
+"t": 80,
+"spot": "A short argument and a question: assumption, weaken, strengthen, flaw, paradox, parallel, inference.",
+"how": "Split the argument into evidence and conclusion, then find the gap between them. Weaken: another cause. Strengthen: a comparison. Assumption: deny it and see if the argument collapses. Paradox: find the fact that makes both sides true.",
+"trap": "Options that are true but irrelevant, and options too extreme to be assumed.",
+"skip": "Parallel-reasoning questions are slow: do them last."
+},
+"a_net": {
+"name": "Network puzzles",
+"t": 70,
+"spot": "Who owes favours to whom, and who can ask whom, directly or through others.",
+"how": "Turn each \"X owes Y\" into one arrow, Y → X (Y can ask X). Then follow arrows. Count go-betweens as arrows - 1.",
+"trap": "Drawing the arrow the wrong way round.",
+"skip": "Draw the arrows once; every question in the set uses the same drawing."
+},
+"order": {
+"name": "Ordering puzzles",
+"t": 75,
+"spot": "People or items in slots: times, shelves, ranks, days.",
+"how": "Draw the slots. Place fixed items first, then blocks (A immediately before B), then the chains (A before B before C). List every arrangement that works before reading the questions.",
+"trap": "Reading \"before\" as \"immediately before\".",
+"skip": "If the list grows past eight arrangements, look for a missed rule."
+},
+"grid": {
+"name": "Matching grids",
+"t": 80,
+"spot": "People matched to two features, such as seat and drink.",
+"how": "Draw a table with one row per position. Fill the facts that fix one cell, then rule out impossible cells. Test each remaining case.",
+"trap": "Losing track of which feature belongs to whom. Keep one table.",
+"skip": "Do \"must be true\" questions after your table is complete."
+},
+"group": {
+"name": "Grouping puzzles",
+"t": 75,
+"spot": "People split into teams or groups of fixed size.",
+"how": "Count the spaces in each group first. Pairs that must stay together can only fit where there are two spaces. Then apply the if-then rules both ways.",
+"trap": "Forgetting the group sizes.",
+"skip": "Use the size limits early: they cut the most cases."
+},
+"select": {
+"name": "Selection puzzles",
+"t": 70,
+"spot": "Choose some people from a list under if-then and either-or rules.",
+"how": "Write each if-then rule both ways (if A then B, so if not B then not A). Find anyone who must be chosen. List the groups that survive.",
+"trap": "Reversing an if-then rule (if B then A).",
+"skip": "If a question adds a condition, apply it first and rebuild only the groups it allows."
+},
+"seat": {
+"name": "Seating puzzles",
+"t": 80,
+"spot": "Seats at a table, in two facing rows or around a circle.",
+"how": "Draw the table with numbered seats. Note which seats are opposite and which are next to each other. Place fixed people, then the people limited by \"not next to\" rules.",
+"trap": "Treating seats across the table as neighbours.",
+"skip": "Try both ends for a person who can sit in two places, and keep both drawings."
+},
+"iq": {
+"name": "IQ: series, codes, letters",
+"t": 40,
+"spot": "Number or letter series, codes, odd one out, heights and ages.",
+"how": "Split series into groups or alternate terms. For codes, compare letter positions. For 'who is tallest', build one line.",
+"trap": "Trap wording: read where the data comes from (the phone-directory question).",
+"skip": "If no pattern after 40 seconds, guess and move on."
+},
+"e_fill": {
+"name": "Fill in the blank: prepositions and usage",
+"t": 25,
+"spot": "A sentence with one or two blanks and short options.",
+"how": "Recall the fixed pair (lead to, pore over, inquiry into, apologise to ... for). Check countable or uncountable (much/many).",
+"trap": "Choosing what sounds natural in Bangla-English rather than the fixed English pair.",
+"skip": "These are quick: answer or skip in 25 seconds."
+},
+"fin": {
+"name": "Finance and accounting",
+"t": 45,
+"spot": "Ratios, present value, perpetuity, bond features, dividend models.",
+"how": "Write the formula first: PV = FV/(1+r)^n, perpetuity = payment/r, ROE = net income/equity, assets = debt + equity.",
+"trap": "Mixing up who benefits from a feature (call vs put).",
+"skip": "Formula questions are fast if you know the formula; otherwise skip."
+},
+"m_int": {
+"name": "Interest: simple and compound",
+"t": 60,
+"spot": "Simple and compound interest, half-yearly or monthly compounding, instalments.",
+"how": "Simple: I = Prt. Compound: A = P(1 + r)^n. For half-yearly, halve r and double n. Interest on interest = CI - SI.",
+"trap": "Using the yearly rate for a half-year period.",
+"skip": "Long powers: estimate and look for 'None'."
+}
+},
+"writing": [
+{
+"id": "x01",
+"kind": "Paragraph",
+"src": "MTB 2018 (15 marks)",
+"title": "Rural development from given words",
+"task": "Write a paragraph using all the words given below, adding a suitable title: village, fishery, education, government, farmers, sanitation, poultry, development, cottage industries, hospital, agriculture, roads, rural markets, rural finance, electrification, awareness, improvement, drinking water supply.",
+"plan": [
+"Title idea: Integrated Rural Development in Bangladesh.",
+"Order the words: economy (agriculture, farmers, fishery, poultry, cottage industries, rural finance) → infrastructure (roads, rural markets, electrification) → social (education, hospital, sanitation, drinking water supply, awareness).",
+"Close with the government's role in improvement and development."
+]
+},
+{
+"id": "x02",
+"kind": "Letter",
+"src": "MTB 2018 (15 marks)",
+"title": "Final reminder to a defaulting borrower",
+"task": "A borrower took a trading loan of Tk 200,000 from your bank. He did not repay as per the schedule. The bank sent first and second reminders, but he did not respond. As a member of the collection team, write a final reminder to the borrower.",
+"plan": [
+"Subject: Final reminder for repayment of overdue trading loan (A/C No. ...).",
+"State the loan, the overdue amount and the two earlier reminders with dates.",
+"Give a firm deadline (for example 15 days) to pay or reschedule.",
+"State the consequence: legal action under the Artha Rin Adalat Ain, reporting to the CIB.",
+"Offer a meeting to discuss repayment."
+]
+},
+{
+"id": "x03",
+"kind": "Essay",
+"src": "MTB 2018 (25 marks)",
+"title": "SDGs implementation in Bangladesh: role of banks",
+"task": "Write an essay on \"SDGs implementation in Bangladesh: Role of Banks\".",
+"plan": [
+"Introduce the SDGs (2030 agenda) and Bangladesh's financing gap.",
+"Financial inclusion (SDG 1, 8): agent banking, mobile banking, SME and women entrepreneur loans.",
+"Green finance (SDG 7, 13): refinancing for solar and green projects, Bangladesh Bank's sustainable finance policy.",
+"Infrastructure and industry (SDG 9), CSR for education and health (SDG 3, 4).",
+"Challenges: NPLs, governance, capacity. Recommendations and conclusion."
+]
+},
+{
+"id": "x04",
+"kind": "Argument",
+"src": "MTB 2018 (25 marks)",
+"title": "Internet and social media: discuss both views",
+"task": "Some people claim that the internet and social media have brought a revolution in communication and entertainment. Others have reservations about the pattern of their use. Discuss both views.",
+"plan": [
+"Introduce both views in two sentences.",
+"Benefits: instant low-cost communication, online learning, business marketing, mobile banking.",
+"Concerns: addiction, misinformation, cyberbullying, privacy and online fraud.",
+"Give your balanced view: the tool is useful, the pattern of use needs rules and digital literacy."
+]
+},
+{
+"id": "x05",
+"kind": "Letter",
+"src": "MTB written (another year)",
+"title": "Declining a loan request: unacceptable collateral",
+"task": "A customer applied for a loan offering an old commercial building and some listed shares as collateral. Write a letter politely declining the request because the collateral is not acceptable, and suggest alternatives.",
+"plan": [
+"Thank the customer and refer to the application (date, amount).",
+"Explain the reasons: age and condition of the building limit its value; share prices are volatile.",
+"Suggest acceptable collateral: FDR, government savings certificates, a better property, or a smaller limit.",
+"Invite them to the branch to discuss. Close politely."
+]
+},
+{
+"id": "x06",
+"kind": "Essay",
+"src": "MTB written (another year)",
+"title": "Brexit and its impact on Bangladesh",
+"task": "Write an essay on \"Brexit\" and its impact on Bangladesh.",
+"plan": [
+"What Brexit was and when it happened.",
+"RMG exports: loss of EU's Everything But Arms access and the need for UK-specific trade terms.",
+"Exchange rate: the pound's fall cut the taka value of UK remittances.",
+"New chances: direct trade deals with the UK, diversification.",
+"Conclusion."
+]
+},
+{
+"id": "x07",
+"kind": "Argument",
+"src": "MTB written (another year)",
+"title": "Tourism: benefits and disadvantages",
+"task": "\"Tourism has emerged as one of the bigger industries of this decade, but its disadvantages cannot be overlooked.\" To what extent do you agree with this statement?",
+"plan": [
+"State the extent of your agreement.",
+"Benefits: jobs, foreign currency, local business (Cox's Bazar, Sylhet, Sundarbans).",
+"Disadvantages: environmental damage, rising local prices, cultural pressure, seasonal income.",
+"Way forward: eco-tourism, regulation, local benefit sharing."
+]
+},
+{
+"id": "x08",
+"kind": "Paragraph",
+"src": "MTB 2016 (15 marks)",
+"title": "Future of Banking (thematic writing)",
+"task": "Write a paragraph on the \"Future of Banking\" using these words: digital, mobile, loan, industry, economy, entrepreneur, competition, interest rate, financial market. Underline the words you take from the list.",
+"plan": [
+"Open with digital and mobile banking changing the industry.",
+"Loans to entrepreneurs, competition among banks and fintechs.",
+"Interest rate policy and a deeper financial market.",
+"Close on the economy."
+]
+},
+{
+"id": "x09",
+"kind": "Letter",
+"src": "MTB 2016 (15 marks)",
+"title": "Soft reminder about an overdue payment",
+"task": "Write a letter to a customer softly reminding him or her about the payment of an overdue amount and the punitive measures the bank would have to enforce in case of non-payment.",
+"plan": [
+"Warm opening: value the relationship.",
+"Facts: which instalments are overdue and by how long.",
+"Request payment within a clear period, offer to discuss if they cannot pay in full.",
+"Mention penal interest, classification of the loan and legal steps politely but clearly."
+]
+},
+{
+"id": "x10",
+"kind": "Report",
+"src": "MTB 2016 (25 marks)",
+"title": "Financial services for economic activity",
+"task": "Write a critical report on the different services provided by the financial sector to facilitate the various levels of economic activities in our country.",
+"plan": [
+"Introduction: role of banks, NBFIs, insurance and capital markets.",
+"Services: deposit mobilisation, credit (industrial, SME, agricultural), trade finance (LC), payments (RTGS, BEFTN, MFS), remittance, investment banking.",
+"Critical points: NPLs, concentration of loans, weak rural reach, capital market depth.",
+"Recommendations."
+]
+},
+{
+"id": "x11",
+"kind": "Argument",
+"src": "MTB 2016 (25 marks)",
+"title": "Banks' CSR: business or social good?",
+"task": "Argue whether the CSR (Corporate Social Responsibility) activities of banks in Bangladesh are mainly a business strategy or a genuine contribution to society.",
+"plan": [
+"Define CSR and Bangladesh Bank's CSR guidelines.",
+"Argument 1: CSR builds reputation and customers, so it serves business.",
+"Argument 2: education, health and disaster relief spending creates real social value.",
+"Your conclusion: both can be true; judge by impact and transparency."
+]
+},
+{
+"id": "f01",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Prospects of Shariah-based banking in Bangladesh",
+"task": "Write an essay on the prospects of Shariah-based banking in Bangladesh.",
+"plan": [
+"Principles: profit-loss sharing, no interest (riba), asset-backed financing (Murabaha, Musharaka, Ijarah).",
+"Growth and market share; many conventional banks opened Islamic windows.",
+"Strengths: customer demand, deposits, SME and trade finance.",
+"Challenges: governance problems in some Islamic banks, Shariah supervision, liquidity tools (sukuk).",
+"Prospects and recommendations."
+]
+},
+{
+"id": "f02",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Money laundering",
+"task": "Write a focus writing on money laundering and its impact on Bangladesh.",
+"plan": [
+"Definition: placement, layering, integration.",
+"Channels: trade mis-invoicing, hundi, real estate, fake accounts.",
+"Effects: capital flight, pressure on reserves, weaker taka, damaged image.",
+"Controls: BFIU, Money Laundering Prevention Act 2012, KYC, suspicious transaction reports.",
+"Suggestions."
+]
+},
+{
+"id": "f03",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Banking's contribution to economic development",
+"task": "Write a focus writing on the contribution of banking to the economic development of the country.",
+"plan": [
+"Banks as intermediaries: savings into investment.",
+"Industrial and SME credit, agriculture, trade finance, remittance flows.",
+"Financial inclusion: agent and mobile banking.",
+"Problems that limit the contribution: NPLs, governance.",
+"Conclusion."
+]
+},
+{
+"id": "f04",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Good governance in the banking sector",
+"task": "Write a focus writing on good governance in the banking sector of Bangladesh.",
+"plan": [
+"What good governance means: accountability, transparency, independent boards, risk management.",
+"Current problems: insider lending, loan scams, political influence, weak boards.",
+"Effects: NPLs, liquidity crises, loss of trust.",
+"Steps: Bangladesh Bank oversight, bank resolution, independent directors, audit."
+]
+},
+{
+"id": "f05",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Non-performing loans and sustainable banking",
+"task": "Write a focus writing on non-performing loans and their impact on the sustainable development of the banking industry in Bangladesh.",
+"plan": [
+"Define NPL (classified loans) and the rising trend.",
+"Causes: weak appraisal, wilful default, political influence, rescheduling culture.",
+"Impact: provisions eat profit, capital shortfall, higher lending rates, less credit to good borrowers.",
+"Remedies: strict recovery, credit bureau use, special courts, governance."
+]
+},
+{
+"id": "f06",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Role of commercial banks in sustainable development",
+"task": "Write a focus writing on the role of commercial banks in the sustainable development of Bangladesh.",
+"plan": [
+"Sustainable development: economic, social, environmental.",
+"Green finance, renewable energy loans, environmental risk checks.",
+"Inclusive finance: women entrepreneurs, farmers, SMEs.",
+"Sustainable banking practices: paperless, CSR, governance.",
+"Conclusion."
+]
+},
+{
+"id": "f07",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Life of a job seeker in Bangladesh",
+"task": "Write a focus writing on the life of a job seeker in Bangladesh.",
+"plan": [
+"The scale: many graduates, few good jobs.",
+"Daily reality: preparation, exams, costs, family pressure, uncertainty.",
+"Causes: skills mismatch, slow private job growth.",
+"Ways forward: skills, entrepreneurship, career guidance; a personal, hopeful ending."
+]
+},
+{
+"id": "f08",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "How the IT sector supports banking",
+"task": "Write a focus writing on how the IT sector plays an important role in the banking sector.",
+"plan": [
+"Core banking systems, online and mobile banking, ATMs, cards.",
+"Payment systems: RTGS, BEFTN, NPSB, MFS.",
+"Benefits: speed, lower cost, wider reach, data for credit decisions.",
+"Risks: cyber attacks (the 2016 reserve heist), fraud; need for cybersecurity.",
+"Conclusion."
+]
+},
+{
+"id": "f09",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Motivation in an organisation",
+"task": "Write a focus writing: motivation plays a vital role in an organisation.",
+"plan": [
+"Define motivation.",
+"Why it matters: productivity, quality, retention.",
+"How: fair pay, recognition, training, career path, good leadership (mention Maslow or Herzberg briefly).",
+"Example from a bank branch.",
+"Conclusion."
+]
+},
+{
+"id": "f10",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "\"Love will give you pain but books will not\"",
+"task": "Explain the saying: \"Love may give you pain, but books will not.\"",
+"plan": [
+"Explain the meaning in your own words.",
+"Books as lasting friends: knowledge, comfort, no betrayal.",
+"A personal or famous example.",
+"A balanced end: people matter too, but books never fail you."
+]
+},
+{
+"id": "f11",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "A friend in need is a friend indeed",
+"task": "Write a focus writing on \"A friend in need is a friend indeed\".",
+"plan": [
+"Meaning of the proverb.",
+"True versus fair-weather friends.",
+"An example from life or history.",
+"Conclusion."
+]
+},
+{
+"id": "f12",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "An ideal person",
+"task": "Write a focus writing on an ideal person.",
+"plan": [
+"Qualities: honesty, empathy, discipline, responsibility.",
+"How such a person acts at home, at work, in society.",
+"An example (a teacher, a leader, a family member).",
+"Why we need such people."
+]
+},
+{
+"id": "f13",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Punctuality",
+"task": "Write a focus writing on punctuality.",
+"plan": [
+"Meaning and value of time.",
+"Punctuality in office and banking: customers, deadlines, trust.",
+"Results of being late.",
+"How to build the habit."
+]
+},
+{
+"id": "f14",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Globalisation",
+"task": "Write a focus writing on globalisation and Bangladesh.",
+"plan": [
+"Meaning: integration of trade, capital, technology and people.",
+"Gains for Bangladesh: RMG exports, remittances, technology, FDI.",
+"Costs: competition, dependence on few markets, inequality.",
+"What Bangladesh should do: diversify, skills, LDC graduation preparation."
+]
+},
+{
+"id": "f15",
+"kind": "Focus",
+"src": "2026 suggestion list",
+"title": "Global warming",
+"task": "Write a focus writing on global warming and Bangladesh.",
+"plan": [
+"Causes: greenhouse gases.",
+"Effects on Bangladesh: sea-level rise, salinity, floods, cyclones, climate migrants.",
+"Role of banks: green finance, climate risk assessment.",
+"Adaptation and mitigation steps."
+]
+},
+{
+"id": "a01",
+"kind": "Argument",
+"src": "Practice (argument)",
+"title": "A cashless economy",
+"task": "\"Bangladesh should move quickly to a cashless economy.\" Do you agree? Give reasons and examples.",
+"plan": [
+"Take a side.",
+"For: transparency, lower cost of cash, less corruption, MFS success.",
+"Against: rural access, literacy, fraud, power and network gaps.",
+"Conclusion with conditions."
+]
+},
+{
+"id": "a02",
+"kind": "Argument",
+"src": "Practice (argument)",
+"title": "Merging weak banks",
+"task": "\"Merging weak banks with strong ones is the best way to fix Bangladesh's banking sector.\" Argue for or against.",
+"plan": [
+"State your position.",
+"For: protects depositors, stronger capital, fewer failures.",
+"Against: strong banks may be weakened; bad loans and governance problems move with them.",
+"Your recommendation (for example, merge only after cleaning up the balance sheet)."
+]
+},
+{
+"id": "t01",
+"kind": "Translation",
+"src": "Practice (translation)",
+"title": "Mobile financial services",
+"task": "Translate into English:\nমোবাইল ফিন্যান্সিয়াল সার্ভিস বাংলাদেশের আর্থিক অন্তর্ভুক্তিতে বড় ভূমিকা রাখছে। গ্রামের মানুষ এখন সহজেই টাকা পাঠাতে ও গ্রহণ করতে পারে। তবে প্রতারণার ঘটনাও বাড়ছে। তাই গ্রাহকদের সচেতন হতে হবে এবং কখনো পিন নম্বর কাউকে জানানো উচিত নয়।",
+"plan": [
+"Model answer: Mobile financial services are playing a major role in financial inclusion in Bangladesh. People in villages can now send and receive money easily. However, cases of fraud are also rising. Customers must therefore be careful and should never share their PIN with anyone."
+]
+},
+{
+"id": "t02",
+"kind": "Translation",
+"src": "Practice (translation)",
+"title": "Policy rate and inflation",
+"task": "Translate into English:\nমূল্যস্ফীতি নিয়ন্ত্রণে বাংলাদেশ ব্যাংক নীতি সুদহার বাড়িয়েছে। এর ফলে ব্যাংক ঋণের সুদের হারও বেড়েছে। ব্যবসায়ীরা বলছেন, এতে বিনিয়োগ কমে যেতে পারে। অর্থনীতিবিদদের মতে, মূল্যস্ফীতি কমাতে এই কঠোর নীতি কিছুদিন চালিয়ে যেতে হবে।",
+"plan": [
+"Model answer: Bangladesh Bank has raised the policy rate to control inflation. As a result, interest rates on bank loans have also gone up. Businesspeople say this may reduce investment. According to economists, this tight policy has to continue for some time to bring inflation down."
+]
+},
+{
+"id": "t03",
+"kind": "Translation",
+"src": "Practice (translation)",
+"title": "Remittance through banking channels",
+"task": "Translate into English:\nপ্রবাসী আয় দেশের বৈদেশিক মুদ্রার রিজার্ভের অন্যতম প্রধান উৎস। সরকার বৈধ পথে রেমিট্যান্স পাঠাতে প্রণোদনা দিচ্ছে। হুন্ডির মাধ্যমে টাকা পাঠালে দেশ বৈদেশিক মুদ্রা হারায়। তাই প্রবাসীদের ব্যাংকিং চ্যানেলে টাকা পাঠাতে উৎসাহিত করা প্রয়োজন।",
+"plan": [
+"Model answer: Remittances from expatriates are one of the main sources of the country's foreign exchange reserves. The government is giving incentives for sending remittances through legal channels. When money is sent through hundi, the country loses foreign currency. Expatriates therefore need to be encouraged to send money through banking channels."
+]
+},
+{
+"id": "t04",
+"kind": "Translation",
+"src": "Practice (translation)",
+"title": "Default loans",
+"task": "Translate into English:\nখেলাপি ঋণ ব্যাংকিং খাতের সবচেয়ে বড় সমস্যা। অনেক প্রভাবশালী ঋণগ্রহীতা ইচ্ছাকৃতভাবে ঋণ পরিশোধ করেন না। এর ফলে ব্যাংকের মূলধন সংকট দেখা দেয়। সুশাসন নিশ্চিত না হলে এই সমস্যার সমাধান সম্ভব নয়।",
+"plan": [
+"Model answer: Default loans are the biggest problem in the banking sector. Many influential borrowers deliberately do not repay their loans. As a result, banks face a capital shortage. This problem cannot be solved unless good governance is ensured."
+]
+}
+],
+"gen": {
+"Argument": [
+"Take a clear side in your first two sentences.",
+"Give 2-3 reasons, each with an example from Bangladesh.",
+"Answer the strongest point on the other side.",
+"End with a one-line conclusion that repeats your side."
+],
+"Focus": [
+"Open with a definition or a striking fact.",
+"Cover causes, current situation and effects, or benefits and problems.",
+"Add one or two Bangladesh examples or figures you are sure of.",
+"Finish with practical suggestions."
+],
+"Essay": [
+"Introduction: what the topic is and why it matters now.",
+"2-3 body paragraphs with headings if you like.",
+"Challenges, then recommendations.",
+"Short conclusion."
+],
+"Letter": [
+"Date, reference number, recipient's name and address.",
+"Subject line in one sentence (include the account or loan number).",
+"Body: the facts, what you need, by when, and what happens otherwise.",
+"Polite close: Yours sincerely, name, designation, branch."
+],
+"Paragraph": [
+"Give a title.",
+"Use every given word and underline it.",
+"Keep one clear thread from start to end.",
+"About 180-220 words."
+],
+"Report": [
+"Title, to/from, date.",
+"Introduction: purpose of the report.",
+"Findings under short headings.",
+"Conclusion and recommendations."
+],
+"Translation": [
+"Translate meaning, not word for word.",
+"Keep tense and numbers accurate.",
+"Use standard banking terms (default loan, policy rate, remittance).",
+"Read your English once for grammar."
+]
+},
+"wm": [
+{
+"id": "wm-int-1",
+"topic": "Interest",
+"q": "A sum of money amounts to Tk 6,050 in 2 years and to Tk 6,655 in 3 years at compound interest. Find the rate of interest and the sum.",
+"a": "Rate 10% per year; sum Tk 5,000",
+"tr": "With compound interest, each year's amount is the previous year's amount × (1 + r). Divide two neighbouring amounts to get the rate.",
+"st": [
+[
+"Find the rate",
+[
+"The 3rd year turns Tk 6,050 into Tk 6,655.",
+"Interest in the 3rd year = 6,655 - 6,050 = Tk 605.",
+"Rate = 605 ÷ 6,050 × 100 = 10%."
+]
+],
+[
+"Find the sum",
+[
+"Let the sum be P.",
+"ATQ, P × (1.10)² = 6,050",
+"Or, P × 1.21 = 6,050",
+"Or, P = 6,050 ÷ 1.21 = 5,000"
+]
+],
+[
+"Check",
+[
+"5,000 × 1.1 = 5,500 after 1 year, 6,050 after 2, 6,655 after 3 ✓"
+]
+],
+[
+"Answer",
+[
+"Rate 10% per year, sum Tk 5,000."
+]
+]
+]
+},
+{
+"id": "wm-int-2",
+"topic": "Interest",
+"q": "Karim borrowed Tk 50,000. He took part of it at 8% simple interest and the rest at 10% simple interest. His total interest for one year was Tk 4,600. How much did he borrow at each rate?",
+"a": "Tk 20,000 at 8% and Tk 30,000 at 10%",
+"tr": "Name one part x. The other part is (total - x). Write one equation for the total interest.",
+"st": [
+[
+"Name the parts",
+[
+"Let the amount at 8% be Tk x.",
+"Then the amount at 10% = Tk (50,000 - x)."
+]
+],
+[
+"Write the equation",
+[
+"ATQ, 8% of x + 10% of (50,000 - x) = 4,600",
+"Or, 0.08x + 5,000 - 0.10x = 4,600",
+"Or, -0.02x = -400",
+"Or, x = 20,000"
+]
+],
+[
+"Find the other part",
+[
+"50,000 - 20,000 = Tk 30,000 at 10%."
+]
+],
+[
+"Check",
+[
+"1,600 + 3,000 = 4,600 ✓"
+]
+],
+[
+"Shortcut (alligation)",
+[
+"Average rate = 4,600 ÷ 50,000 = 9.2%. Distances: 10 - 9.2 = 0.8 and 9.2 - 8 = 1.2. So 8% part : 10% part = 0.8 : 1.2 = 2 : 3 → 20,000 and 30,000."
+]
+]
+]
+},
+{
+"id": "wm-int-3",
+"topic": "Interest",
+"q": "The difference between the compound interest and the simple interest on a sum for 3 years at 10% per year is Tk 93. Find the sum.",
+"a": "Tk 3,000",
+"tr": "Work with a sum of Tk 1,000 first, find the difference for that sum, then scale up.",
+"st": [
+[
+"Try Tk 1,000",
+[
+"CI for 3 years: 1,000 × 1.1³ - 1,000 = 1,331 - 1,000 = Tk 331",
+"SI for 3 years: 1,000 × 10% × 3 = Tk 300",
+"Difference = Tk 31"
+]
+],
+[
+"Scale up",
+[
+"Tk 1,000 gives a difference of Tk 31.",
+"Let the sum be P. ATQ, P × 31 ÷ 1,000 = 93",
+"Or, P = 93 × 1,000 ÷ 31 = 3,000"
+]
+],
+[
+"Formula to remember",
+[
+"For 3 years: difference = P × (r/100)² × (3 + r/100) = P × 0.01 × 3.1 = 0.031P."
+]
+],
+[
+"Answer",
+[
+"Tk 3,000."
+]
+]
+]
+},
+{
+"id": "wm-int-4",
+"topic": "Interest",
+"q": "Nadia deposits Tk 12,000 in a fixed deposit at 8% per year, compounded half-yearly. What will she receive after 1½ years?",
+"a": "Tk 13,498.37",
+"tr": "Half-yearly compounding: halve the rate and double the number of periods.",
+"st": [
+[
+"Set the periods",
+[
+"Rate per half-year = 8% ÷ 2 = 4%.",
+"Number of half-years in 1½ years = 3."
+]
+],
+[
+"Apply the formula",
+[
+"Amount = P (1 + r)^n = 12,000 × (1.04)³"
+]
+],
+[
+"Work it out",
+[
+"1.04² = 1.0816",
+"1.0816 × 1.04 = 1.124864",
+"12,000 × 1.124864 = 13,498.37"
+]
+],
+[
+"Answer",
+[
+"Tk 13,498.37 (interest Tk 1,498.37)."
+]
+]
+]
+},
+{
+"id": "wm-int-5",
+"topic": "Interest",
+"q": "A sum of money at simple interest amounts to Tk 7,800 in 3 years and to Tk 9,000 in 5 years. Find the sum and the rate of interest.",
+"a": "Sum Tk 6,000; rate 10% per year",
+"tr": "The extra years give the interest for those years. Simple interest is the same every year.",
+"st": [
+[
+"Interest for the extra 2 years",
+[
+"9,000 - 7,800 = Tk 1,200 for 2 years.",
+"So yearly interest = Tk 600."
+]
+],
+[
+"Find the sum",
+[
+"Interest for 3 years = 3 × 600 = Tk 1,800.",
+"Sum = 7,800 - 1,800 = Tk 6,000."
+]
+],
+[
+"Find the rate",
+[
+"Rate = 600 ÷ 6,000 × 100 = 10%."
+]
+],
+[
+"Answer",
+[
+"Sum Tk 6,000 at 10% per year."
+]
+]
+]
+},
+{
+"id": "wm-int-6",
+"topic": "Interest",
+"q": "A loan of Tk 10,500 is to be repaid in two equal yearly instalments at 10% compound interest. Find each instalment.",
+"a": "Tk 6,050",
+"tr": "The loan equals the present value of the instalments: each instalment discounted back to today.",
+"st": [
+[
+"Set up",
+[
+"Let each instalment be Tk x.",
+"The first is paid after 1 year, the second after 2 years."
+]
+],
+[
+"Write the equation",
+[
+"ATQ, x ÷ 1.1 + x ÷ 1.21 = 10,500",
+"Multiply by 1.21: 1.1x + x = 10,500 × 1.21",
+"Or, 2.1x = 12,705",
+"Or, x = 6,050"
+]
+],
+[
+"Check",
+[
+"After year 1: 10,500 × 1.1 = 11,550; pay 6,050, left 5,500.",
+"After year 2: 5,500 × 1.1 = 6,050; pay 6,050, left 0 ✓"
+]
+],
+[
+"Answer",
+[
+"Each instalment is Tk 6,050."
+]
+]
+]
+},
+{
+"id": "wm-spd-1",
+"topic": "Speed and distance",
+"q": "Two trains 150 m and 100 m long run on parallel tracks in the same direction at 60 km/h and 42 km/h. How long does the faster train take to pass the slower one completely?",
+"a": "50 seconds",
+"tr": "Same direction: subtract the speeds. The faster train must cover both lengths.",
+"st": [
+[
+"Relative speed",
+[
+"60 - 42 = 18 km/h = 18 × 5/18 = 5 m/s."
+]
+],
+[
+"Distance to cover",
+[
+"150 + 100 = 250 m."
+]
+],
+[
+"Time",
+[
+"Time = distance ÷ speed = 250 ÷ 5 = 50 seconds."
+]
+],
+[
+"Watch out",
+[
+"Opposite directions would add the speeds: 102 km/h."
+]
+]
+]
+},
+{
+"id": "wm-spd-2",
+"topic": "Speed and distance",
+"q": "A boatman rows 30 km downstream in 2 hours and 18 km upstream in 3 hours. Find his speed in still water and the speed of the current.",
+"a": "Boat 10.5 km/h; current 4.5 km/h",
+"tr": "Downstream = boat + current. Upstream = boat - current. Add and halve, subtract and halve.",
+"st": [
+[
+"Find the two speeds",
+[
+"Downstream speed = 30 ÷ 2 = 15 km/h.",
+"Upstream speed = 18 ÷ 3 = 6 km/h."
+]
+],
+[
+"Write the equations",
+[
+"Let boat speed = b and current = c.",
+"b + c = 15 and b - c = 6."
+]
+],
+[
+"Solve",
+[
+"Adding: 2b = 21, so b = 10.5 km/h.",
+"c = 15 - 10.5 = 4.5 km/h."
+]
+],
+[
+"Answer",
+[
+"Boat 10.5 km/h, current 4.5 km/h."
+]
+]
+]
+},
+{
+"id": "wm-spd-3",
+"topic": "Speed and distance",
+"q": "A train passes a signal pole in 15 seconds and a 300 m long platform in 27 seconds. Find the length and the speed of the train.",
+"a": "Length 375 m; speed 90 km/h",
+"tr": "Passing a pole covers the train's own length. Passing a platform covers train + platform. The difference is the platform.",
+"st": [
+[
+"Find the speed",
+[
+"The extra 12 seconds (27 - 15) are spent covering the 300 m platform.",
+"Speed = 300 ÷ 12 = 25 m/s."
+]
+],
+[
+"Find the length",
+[
+"In 15 seconds the train covers its own length: 25 × 15 = 375 m."
+]
+],
+[
+"Convert the speed",
+[
+"25 m/s × 18/5 = 90 km/h."
+]
+],
+[
+"Answer",
+[
+"Length 375 m, speed 90 km/h."
+]
+]
+]
+},
+{
+"id": "wm-spd-4",
+"topic": "Speed and distance",
+"q": "A car goes from A to B at 60 km/h and returns at 40 km/h. The whole journey takes 10 hours. Find the distance AB and the average speed.",
+"a": "240 km; average 48 km/h",
+"tr": "Let the distance be d. Time = distance ÷ speed for each leg.",
+"st": [
+[
+"Write the equation",
+[
+"Let AB = d km.",
+"ATQ, d/60 + d/40 = 10",
+"LCM 120: (2d + 3d)/120 = 10",
+"Or, 5d = 1,200",
+"Or, d = 240 km"
+]
+],
+[
+"Average speed",
+[
+"Total distance 480 km ÷ 10 h = 48 km/h."
+]
+],
+[
+"Watch out",
+[
+"The average is not (60 + 40)/2 = 50. The car spends longer at 40 km/h."
+]
+]
+]
+},
+{
+"id": "wm-spd-5",
+"topic": "Speed and distance",
+"q": "Rahim leaves Dhaka at 8:00 am driving towards Cumilla at 40 km/h. Karim leaves Dhaka at 10:00 am on the same road at 60 km/h. When and how far from Dhaka will Karim catch Rahim?",
+"a": "At 2:00 pm, 240 km from Dhaka",
+"tr": "Head start ÷ the speed at which the gap closes = time to catch up.",
+"st": [
+[
+"Rahim's head start",
+[
+"By 10:00 am Rahim has driven 2 h × 40 = 80 km."
+]
+],
+[
+"Closing speed",
+[
+"Karim gains 60 - 40 = 20 km every hour."
+]
+],
+[
+"Time to catch up",
+[
+"80 ÷ 20 = 4 hours after 10:00 am = 2:00 pm."
+]
+],
+[
+"Distance from Dhaka",
+[
+"Karim drives 4 h × 60 = 240 km.",
+"Check: Rahim drives 6 h × 40 = 240 km ✓"
+]
+]
+]
+},
+{
+"id": "wm-spd-6",
+"topic": "Speed and distance",
+"q": "Walking at 5 km/h, Sumon reaches his office 10 minutes late. Walking at 6 km/h, he reaches 5 minutes early. How far is his office?",
+"a": "7.5 km",
+"tr": "The difference between the two times equals the gap between late and early.",
+"st": [
+[
+"Time gap",
+[
+"From 10 minutes late to 5 minutes early = 15 minutes = 1/4 hour."
+]
+],
+[
+"Write the equation",
+[
+"Let the distance be d km.",
+"ATQ, d/5 - d/6 = 1/4",
+"Or, d/30 = 1/4",
+"Or, d = 7.5 km"
+]
+],
+[
+"Check",
+[
+"At 5 km/h: 1.5 h. At 6 km/h: 1.25 h. Difference 0.25 h = 15 min ✓"
+]
+]
+]
+},
+{
+"id": "wm-pct-1",
+"topic": "Percentage and profit",
+"q": "A shopkeeper marks his goods 40% above cost price and gives a 15% discount. He still gains Tk 190 on an item. Find the cost price.",
+"a": "Tk 1,000",
+"tr": "Take cost price = 100. Apply the markup, then the discount on the marked price.",
+"st": [
+[
+"Use cost = 100",
+[
+"Marked price = 100 + 40 = 140.",
+"Discount 15% of 140 = 21. Selling price = 119.",
+"Profit = 19 on a cost of 100, so 19%."
+]
+],
+[
+"Turn into taka",
+[
+"19% of cost = Tk 190.",
+"Cost = 190 × 100 ÷ 19 = Tk 1,000."
+]
+],
+[
+"Check",
+[
+"Marked Tk 1,400, sold at Tk 1,190, profit Tk 190 ✓"
+]
+]
+]
+},
+{
+"id": "wm-pct-2",
+"topic": "Percentage and profit",
+"q": "A town's population rose by 10% in the first year and fell by 10% in the second year. It is now 79,200. What was it two years ago?",
+"a": "80,000",
+"tr": "Successive changes multiply. +10% then -10% is not zero change.",
+"st": [
+[
+"Write the equation",
+[
+"Let the population two years ago be P.",
+"ATQ, P × 1.10 × 0.90 = 79,200",
+"Or, 0.99P = 79,200",
+"Or, P = 80,000"
+]
+],
+[
+"Check",
+[
+"80,000 → 88,000 → 79,200 ✓"
+]
+],
+[
+"Watch out",
+[
+"The net change is a 1% fall, not zero."
+]
+]
+]
+},
+{
+"id": "wm-pct-3",
+"topic": "Percentage and profit",
+"q": "By selling a bicycle for Tk 9,600, a trader loses 20%. At what price should he sell it to make a 15% profit?",
+"a": "Tk 13,800",
+"tr": "Find the cost price first. All profit and loss percentages are on the cost.",
+"st": [
+[
+"Find the cost price",
+[
+"Selling at a 20% loss means selling at 80% of cost.",
+"ATQ, 80% of cost = 9,600",
+"Cost = 9,600 × 100 ÷ 80 = Tk 12,000."
+]
+],
+[
+"Price for 15% profit",
+[
+"115% of 12,000 = Tk 13,800."
+]
+],
+[
+"Answer",
+[
+"Tk 13,800."
+]
+]
+]
+},
+{
+"id": "wm-pct-4",
+"topic": "Percentage and profit",
+"q": "In an examination, 65% of the candidates passed English, 55% passed Mathematics and 25% failed both. If 1,350 candidates passed both subjects, how many candidates sat the examination?",
+"a": "3,000",
+"tr": "Use a Venn diagram: passed at least one = 100% - failed both.",
+"st": [
+[
+"Passed at least one",
+[
+"100% - 25% = 75%."
+]
+],
+[
+"Passed both",
+[
+"English + Maths - both = at least one",
+"65 + 55 - both = 75",
+"both = 45%"
+]
+],
+[
+"Total",
+[
+"45% of total = 1,350",
+"Total = 1,350 × 100 ÷ 45 = 3,000."
+]
+]
+]
+},
+{
+"id": "wm-pct-5",
+"topic": "Percentage and profit",
+"q": "Rina's salary was first raised by 20% and then cut by 20%. Her salary is now Tk 48,000. What was her original salary, and what is the net percentage change?",
+"a": "Tk 50,000; a net fall of 4%",
+"tr": "Successive changes multiply: 1.2 × 0.8 = 0.96.",
+"st": [
+[
+"Write the equation",
+[
+"Let the original salary be S.",
+"ATQ, S × 1.20 × 0.80 = 48,000",
+"Or, 0.96S = 48,000",
+"Or, S = 50,000"
+]
+],
+[
+"Net change",
+[
+"0.96 means a 4% fall."
+]
+],
+[
+"Shortcut",
+[
+"For +x% then -x%, the net change is a fall of x²/100 % = 400/100 = 4%."
+]
+]
+]
+},
+{
+"id": "wm-mix-1",
+"topic": "Mixture",
+"q": "40 litres of milk contain 10% water. How much water must be added to make the water 20% of the mixture?",
+"a": "5 litres",
+"tr": "The pure milk does not change. Find the new total from the milk.",
+"st": [
+[
+"The milk that stays fixed",
+[
+"Milk = 90% of 40 = 36 litres."
+]
+],
+[
+"New total",
+[
+"In the new mixture, milk is 80%.",
+"ATQ, 80% of new total = 36",
+"New total = 36 × 100 ÷ 80 = 45 litres."
+]
+],
+[
+"Water added",
+[
+"45 - 40 = 5 litres."
+]
+]
+]
+},
+{
+"id": "wm-mix-2",
+"topic": "Mixture",
+"q": "A trader mixes rice costing Tk 60 per kg with rice costing Tk 75 per kg and sells the mixture at Tk 78 per kg, making a 20% profit. In what ratio did he mix them?",
+"a": "2 : 1",
+"tr": "First find the cost price of the mixture, then use alligation.",
+"st": [
+[
+"Cost of the mixture",
+[
+"Selling price 78 is 120% of cost.",
+"Cost = 78 × 100 ÷ 120 = Tk 65 per kg."
+]
+],
+[
+"Alligation",
+[
+"Cheaper (60) is 5 below 65. Dearer (75) is 10 above 65.",
+"Cheaper : dearer = 10 : 5 = 2 : 1."
+]
+],
+[
+"Check",
+[
+"2 kg × 60 + 1 kg × 75 = 195 for 3 kg = Tk 65 per kg ✓"
+]
+]
+]
+},
+{
+"id": "wm-mix-3",
+"topic": "Mixture",
+"q": "A container holds 60 litres of milk. 6 litres are taken out and replaced with water. This is done three times in all. How much milk is left in the container?",
+"a": "43.74 litres",
+"tr": "Each time, the milk left is multiplied by (1 - removed ÷ total).",
+"st": [
+[
+"Fraction kept each time",
+[
+"6 litres out of 60 = 1/10 removed, so 9/10 kept."
+]
+],
+[
+"Apply three times",
+[
+"Milk left = 60 × (9/10)³ = 60 × 0.729 = 43.74 litres."
+]
+],
+[
+"Check the first step",
+[
+"After one replacement: 54 litres of milk ✓ (60 - 6)"
+]
+]
+]
+},
+{
+"id": "wm-mix-4",
+"topic": "Mixture",
+"q": "Alloy A has copper and zinc in the ratio 3 : 2. Alloy B has them in the ratio 4 : 1. Equal weights of A and B are melted together. Find the ratio of copper to zinc in the new alloy.",
+"a": "copper 3 kg, zinc 2 kg.",
+"tr": "Take 5 kg of each so the fractions become whole numbers.",
+"st": [
+[
+"Take 5 kg of each",
+[
+"B: copper 4 kg, zinc 1 kg."
+]
+],
+[
+"Add",
+[
+"Copper 7 kg, zinc 3 kg."
+]
+],
+[
+"Answer",
+[
+"7 : 3."
+]
+]
+]
+},
+{
+"id": "wm-wrk-1",
+"topic": "Time and work",
+"q": "A and B together can finish a job in 12 days, B and C in 15 days, and C and A in 20 days. How long would each take alone?",
+"a": "A 30 days, B 20 days, C 60 days",
+"tr": "Add all three pair rates: that counts each person twice. Halve it to get all three together.",
+"st": [
+[
+"Make the job 60 units",
+[
+"A + B = 60/12 = 5 units a day.",
+"B + C = 60/15 = 4 units a day.",
+"C + A = 60/20 = 3 units a day."
+]
+],
+[
+"All three together",
+[
+"2(A + B + C) = 5 + 4 + 3 = 12, so A + B + C = 6 units a day."
+]
+],
+[
+"Each person",
+[
+"A = 6 - 4 = 2 units a day → 60 ÷ 2 = 30 days.",
+"B = 6 - 3 = 3 units a day → 20 days.",
+"C = 6 - 5 = 1 unit a day → 60 days."
+]
+]
+]
+},
+{
+"id": "wm-wrk-2",
+"topic": "Time and work",
+"q": "Pipes A and B can fill a tank in 20 minutes and 30 minutes. Pipe C can empty the full tank in 15 minutes. All three are opened together; after 6 minutes, C is closed. How much longer will it take to fill the tank?",
+"a": "10.8 minutes (10 minutes 48 seconds)",
+"tr": "Make the tank a number of units every time divides. Treat the emptying pipe as negative.",
+"st": [
+[
+"Make the tank 60 units",
+[
+"A fills 3 units a minute, B fills 2, C empties 4."
+]
+],
+[
+"First 6 minutes",
+[
+"Net = 3 + 2 - 4 = 1 unit a minute → 6 units filled."
+]
+],
+[
+"After C is closed",
+[
+"Left: 60 - 6 = 54 units at 3 + 2 = 5 units a minute.",
+"Time = 54 ÷ 5 = 10.8 minutes = 10 minutes 48 seconds."
+]
+]
+]
+},
+{
+"id": "wm-wrk-3",
+"topic": "Time and work",
+"q": "10 workers can finish a job in 15 days. After they work for 5 days, 5 more workers join them. In how many days in total is the job finished?",
+"a": "11 2/3 days",
+"tr": "Count the job in worker-days.",
+"st": [
+[
+"Whole job",
+[
+"10 × 15 = 150 worker-days."
+]
+],
+[
+"Done in the first 5 days",
+[
+"10 × 5 = 50 worker-days. Left: 100."
+]
+],
+[
+"With 15 workers",
+[
+"100 ÷ 15 = 6 2/3 days."
+]
+],
+[
+"Total",
+[
+"5 + 6 2/3 = 11 2/3 days."
+]
+]
+]
+},
+{
+"id": "wm-wrk-4",
+"topic": "Time and work",
+"q": "A can do a job in 10 days and B in 15 days. They work together and are paid Tk 7,500 for the job. How much should each receive?",
+"a": "A Tk 4,500, B Tk 3,000",
+"tr": "Working together for the same days, pay is shared in the ratio of their daily work.",
+"st": [
+[
+"Daily work",
+[
+"Make the job 30 units: A does 3 a day, B does 2 a day."
+]
+],
+[
+"Ratio",
+[
+"A : B = 3 : 2."
+]
+],
+[
+"Shares",
+[
+"A = 3/5 × 7,500 = Tk 4,500.",
+"B = 2/5 × 7,500 = Tk 3,000."
+]
+]
+]
+},
+{
+"id": "wm-wrk-5",
+"topic": "Time and work",
+"q": "A is twice as efficient as B. Together they finish a job in 18 days. How long would A take alone?",
+"a": "27 days",
+"tr": "Twice as efficient means twice the work per day, so half the time.",
+"st": [
+[
+"Share of the daily work",
+[
+"A : B = 2 : 1, so A does 2/3 of each day's work."
+]
+],
+[
+"A's daily rate",
+[
+"Together they do 1/18 of the job a day.",
+"A does 2/3 × 1/18 = 1/27 a day."
+]
+],
+[
+"A alone",
+[
+"27 days."
+]
+],
+[
+"Check",
+[
+"B alone 54 days. 1/27 + 1/54 = 3/54 = 1/18 ✓"
+]
+]
+]
+}
+],
+"sets": [
+{
+"n": 1,
+"m": [
+"wm-int-1",
+"wm-spd-1",
+"wm-pct-1"
+],
+"w": "a01"
+},
+{
+"n": 2,
+"m": [
+"wm-int-2",
+"wm-spd-3",
+"wm-mix-1"
+],
+"w": "f05"
+},
+{
+"n": 3,
+"m": [
+"wm-int-3",
+"wm-wrk-1",
+"wm-pct-2"
+],
+"w": "x04"
+},
+{
+"n": 4,
+"m": [
+"wm-int-5",
+"wm-spd-4",
+"wm-mix-2"
+],
+"w": "f02"
+},
+{
+"n": 5,
+"m": [
+"wm-int-4",
+"wm-wrk-2",
+"wm-pct-3"
+],
+"w": "x11"
+},
+{
+"n": 6,
+"m": [
+"wm-int-6",
+"wm-spd-2",
+"wm-mix-3"
+],
+"w": "f08"
+},
+{
+"n": 7,
+"m": [
+"wm-spd-5",
+"wm-wrk-3",
+"wm-pct-4"
+],
+"w": "a02"
+},
+{
+"n": 8,
+"m": [
+"wm-spd-6",
+"wm-wrk-4",
+"wm-pct-5"
+],
+"w": "x03"
+},
+{
+"n": 9,
+"m": [
+"wm-mix-4",
+"wm-wrk-5",
+"wm-int-2"
+],
+"w": "f01"
+}
+]
+}
