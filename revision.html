@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTB written test revision sheet</title>
+<meta name="claude:search" content="One-page revision sheet for the Mutual Trust Bank MTO written test: exam-day plan, number basics, formulas with small worked examples for percentages, profit and loss, simple and compound interest, finance ratios, ratio, mixture, time and work, speed and distance, algebra, geometry, counting and probability, puzzle techniques, and templates for written maths answers, essays, letters and translation.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a1c);--ink:light-dark(#152227,#e4eeef);--soft:light-dark(#566a70,#9fb3b7);--line:light-dark(#d5e0e1,#2c3d41);--band:light-dark(#00463c,#0b2f2a);--bandink:#ffffff;--tint:light-dark(#eef6f4,#16292a);--acc:light-dark(#b3261e,#ff9a8f);--key:light-dark(#00634f,#7fe0c4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(30px,6vw,46px)}h2{font-size:26px;padding-top:8px}h3{font-size:18px}
+p{margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right))}
+header{background:var(--band);color:var(--bandink);padding:28px 0 24px}
+header p{max-width:70ch;opacity:.92;margin-top:10px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:99px}
+nav a:hover{border-color:var(--key)}
+main .wrap{display:grid;gap:34px;padding-block:28px 60px}
+section{display:grid;gap:14px;scroll-margin-top:64px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:grid;gap:8px;align-content:start}
+.card h3{color:var(--key)}
+.f{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:15px;background:var(--tint);padding:6px 10px;border-radius:6px;overflow-x:auto;white-space:pre-wrap}
+.ex{font-size:15px;border-left:3px solid var(--key);padding-left:10px}
+.ex b{color:var(--key)}
+.trap{font-size:15px}.trap b{color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}th{color:var(--soft);font-weight:500;font-size:14px}
+.scroll{overflow-x:auto}
+ul,ol{margin:0;padding-left:20px;display:grid;gap:4px}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}
+.plan div{background:var(--tint);border-radius:8px;padding:12px 14px}
+.plan b{display:block;font-size:20px;font-family:"Inter Tight",sans-serif;color:var(--key)}
+.sheet{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:14.5px;background:var(--tint);border-radius:8px;padding:14px 16px;white-space:pre-wrap;overflow-x:auto;line-height:1.6}
+@media print{nav{display:none}header{background:none;color:#000}section{break-inside:avoid-page}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>MTB written test: revision sheet</h1>
+<p>Read top to bottom once, slowly. Each formula has a tiny worked example so you can see it work. You don't need everything: the starred cards (★) cover most of the written maths.</p>
+</div></header>
+<nav><div class="wrap">
+<a href="#plan">Exam plan</a><a href="#basics">Basics</a><a href="#pct">Percent and profit</a><a href="#int">Interest ★</a><a href="#fin">Finance</a><a href="#ratio">Ratio and mixture ★</a><a href="#work">Work ★</a><a href="#speed">Speed ★</a><a href="#alg">Algebra</a><a href="#geo">Geometry</a><a href="#prob">Counting</a><a href="#iq">IQ and puzzles</a><a href="#wm">Written maths layout</a><a href="#writing">Essay, letter, translation</a><a href="#eng">English rules</a><a href="#last">Last check</a>
+</div></nav>
+<main><div class="wrap">
+
+<section id="plan">
+<h2>Exam plan</h2>
+<div class="plan">
+<div><b>MCQ first</b>40 to 50 minutes. You must pass this part, or your written sheet is not marked. Do the easy questions first, mark the slow ones, come back.</div>
+<div><b>3 maths, ~25 min</b>About 8 minutes each in the written part. Write the method; marks come for steps even if the final number slips.</div>
+<div><b>1 essay, ~20 min</b>Argument or focus. Plan for 2 to 3 minutes, write 250 to 350 words with headings.</div>
+<div><b>Last 2 min</b>Check every maths answer has units (Tk, km, days) and is underlined.</div>
+</div>
+<p class="trap"><b>If stuck:</b> write the formula and what you know ("Let the sum be P. Given A = ..."). That earns method marks. Move on and return.</p>
+</section>
+
+<section id="basics">
+<h2>Basics you will use everywhere</h2>
+<div class="grid">
+<div class="card"><h3>Fractions as percentages</h3><div class="scroll"><table>
+<tr><th>Fraction</th><th>%</th><th>Fraction</th><th>%</th></tr>
+<tr><td>1/2</td><td>50</td><td>1/7</td><td>14.29</td></tr>
+<tr><td>1/3</td><td>33.33</td><td>1/8</td><td>12.5</td></tr>
+<tr><td>1/4</td><td>25</td><td>1/9</td><td>11.11</td></tr>
+<tr><td>1/5</td><td>20</td><td>1/10</td><td>10</td></tr>
+<tr><td>1/6</td><td>16.67</td><td>1/12</td><td>8.33</td></tr>
+<tr><td>3/4</td><td>75</td><td>1/20</td><td>5</td></tr>
+</table></div></div>
+<div class="card"><h3>Powers you'll need for interest</h3><div class="scroll"><table>
+<tr><th>Value</th><th>Result</th></tr>
+<tr><td>1.05² / 1.05³</td><td>1.1025 / 1.157625</td></tr>
+<tr><td>1.04² / 1.04³</td><td>1.0816 / 1.124864</td></tr>
+<tr><td>1.08²</td><td>1.1664</td></tr>
+<tr><td>1.1² / 1.1³</td><td>1.21 / 1.331</td></tr>
+<tr><td>1.12²</td><td>1.2544</td></tr>
+<tr><td>1.2² / 1.2³</td><td>1.44 / 1.728</td></tr>
+</table></div></div>
+<div class="card"><h3>Squares and cubes</h3><p>Squares 11–20: 121, 144, 169, 196, 225, 256, 289, 324, 361, 400. 25² = 625.</p><p>Cubes 1–10: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000.</p><p>Powers of 2: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024.</p></div>
+<div class="card"><h3>Units</h3><div class="f">km/h → m/s : × 5/18      m/s → km/h : × 18/5
+1 hour = 60 min = 3600 s   1 km = 1000 m
+1 lakh = 1,00,000   1 crore = 100 lakh
+Banker's year for days: t = days/360 (or 365 if told)</div></div>
+<div class="card"><h3>Divisibility, LCM and HCF</h3><ul><li>By 3 or 9: digit sum divisible by 3 or 9.</li><li>By 4: last two digits. By 8: last three.</li><li>By 11: alternate digit sums differ by 0 or 11.</li><li><b>LCM</b> = "together again" (bells, lights, laps). <b>HCF</b> = "biggest equal piece" (cutting ropes).</li><li>LCM × HCF = product of the two numbers.</li></ul></div>
+<div class="card"><h3>Odd, even, remainders</h3><ul><li>odd × odd = odd; anything × even = even; odd + odd = even.</li><li>nth odd number = 2n − 1. nth even = 2n.</li><li>Remainders multiply: replace each number by its remainder, multiply, divide again.</li><li>Trailing zeros = number of (2 × 5) pairs.</li></ul></div>
+</div>
+</section>
+
+<section id="pct">
+<h2>Percentage, profit and loss</h2>
+<div class="grid">
+<div class="card"><h3>Percentage basics</h3><div class="f">x% of y = x × y / 100
+% change = (new − old) / old × 100
+Original = new ÷ (1 + r)   if it rose by r
+Original = new ÷ (1 − r)   if it fell by r</div><p class="ex"><b>e.g.</b> Price is Tk 690 after a 15% rise. Original = 690 ÷ 1.15 = <b>Tk 600</b>.</p></div>
+<div class="card"><h3>Successive changes</h3><div class="f">Net % = a + b + ab/100   (use − for a fall)
++x then −x  →  net fall of x²/100 %</div><p class="ex"><b>e.g.</b> +20% then −10%: 20 − 10 − 200/100 = <b>+8%</b>. Check: 100 → 120 → 108.</p><p class="trap"><b>Trap:</b> +10% then −10% is not zero; it is −1%.</p></div>
+<div class="card"><h3>Profit and loss</h3><div class="f">Profit % = profit / cost × 100   (always on COST)
+SP = CP × (1 + p/100)      CP = SP ÷ (1 + p/100)
+Loss: use (1 − l/100)</div><p class="ex"><b>e.g.</b> Sold at Tk 960 with 20% loss. CP = 960 ÷ 0.8 = <b>Tk 1,200</b>. For 15% profit: 1,200 × 1.15 = <b>Tk 1,380</b>.</p></div>
+<div class="card"><h3>Mark-up and discount</h3><div class="f">Marked price = CP × (1 + markup)
+SP = Marked × (1 − discount)
+Take CP = 100 and work it through</div><p class="ex"><b>e.g.</b> Mark up 40%, discount 15%: 100 → 140 → 119. Profit <b>19%</b>.</p></div>
+<div class="card"><h3>Two items, same selling price</h3><div class="f">One at +x%, one at −x%  →  always a LOSS of x²/100 %</div><p class="ex"><b>e.g.</b> ±20% → loss of 4%.</p></div>
+<div class="card"><h3>Price up, spend the same</h3><div class="f">Cut in consumption = r ÷ (100 + r) × 100</div><p class="ex"><b>e.g.</b> Price +25% → cut 25/125 = <b>20%</b>.</p></div>
+<div class="card"><h3>Pass marks and exam %</h3><p>The gap between two percentages = the gap in marks.</p><p class="ex"><b>e.g.</b> 32% fails by 24, 47% passes by 36. 15% = 60 marks, so full marks = 400, pass mark = 128 + 24 = <b>152</b>.</p></div>
+<div class="card"><h3>Venn (two groups)</h3><div class="f">Total = A + B − both + neither</div><p class="ex"><b>e.g.</b> 65% passed English, 55% Maths, 25% failed both. Both = 65 + 55 − 75 = <b>45%</b>.</p></div>
+</div>
+</section>
+
+<section id="int">
+<h2>Interest ★ (comes in almost every paper)</h2>
+<div class="grid">
+<div class="card"><h3>Simple interest</h3><div class="f">I = P × r × t / 100
+Amount A = P + I
+t in years: 6 months = 0.5, 120 days = 1/3</div><p class="ex"><b>e.g.</b> Tk 360 interest at 6% for 120 days: 360 = P × 6 × (1/3) / 100 → P = <b>Tk 18,000</b>.</p></div>
+<div class="card"><h3>SI from two amounts</h3><p>Difference of the amounts = interest for the extra years.</p><p class="ex"><b>e.g.</b> Tk 7,800 after 3 yrs, Tk 9,000 after 5 yrs. 2 yrs' interest = 1,200 → 600 a year. P = 7,800 − 1,800 = <b>6,000</b>; r = 600/6,000 = <b>10%</b>.</p></div>
+<div class="card"><h3>Compound interest</h3><div class="f">A = P (1 + r/100)ⁿ
+CI = A − P
+Half-yearly : rate ÷ 2, years × 2
+Quarterly   : rate ÷ 4, years × 4
+Monthly     : rate ÷ 12, years × 12</div><p class="ex"><b>e.g.</b> Tk 12,000 at 8% half-yearly for 1½ yrs: 4% for 3 periods → 12,000 × 1.124864 = <b>Tk 13,498.37</b>.</p></div>
+<div class="card"><h3>Rate from two CI amounts</h3><p>Next year's amount ÷ this year's = (1 + r).</p><p class="ex"><b>e.g.</b> Tk 6,050 after 2 yrs, Tk 6,655 after 3: 6,655 ÷ 6,050 = 1.1 → <b>10%</b>. P = 6,050 ÷ 1.21 = <b>5,000</b>.</p></div>
+<div class="card"><h3>CI − SI shortcuts</h3><div class="f">2 years: D = P (r/100)²
+3 years: D = P (r/100)² (3 + r/100)</div><p class="ex"><b>e.g.</b> 2 yrs at 6%, D = 72 → P = 72 ÷ 0.0036 = <b>Tk 20,000</b>.</p></div>
+<div class="card"><h3>Equal instalments (CI)</h3><p>Loan = each instalment discounted back to today.</p><div class="f">Loan = x/(1+r) + x/(1+r)²  (+ x/(1+r)³ ...)</div><p class="ex"><b>e.g.</b> Tk 10,500, 2 instalments at 10%: x/1.1 + x/1.21 = 10,500 → 2.1x = 12,705 → <b>x = 6,050</b>.</p></div>
+<div class="card"><h3>Doubling and tripling</h3><p>Simple interest: doubles in n years → interest of 100% in n years → triples in 2n years.</p><p>Compound: rule of 72 — years to double ≈ 72 ÷ rate.</p></div>
+<div class="card"><h3>Money split at two rates</h3><p>Let part 1 = x, part 2 = total − x. One equation for total interest. Or alligation on the rates.</p><p class="ex"><b>e.g.</b> Tk 50,000 at 8% and 10%, interest 4,600: 0.08x + 0.1(50,000 − x) = 4,600 → <b>x = 20,000</b> at 8%.</p></div>
+</div>
+</section>
+
+<section id="fin">
+<h2>Finance and accounting (MCQ)</h2>
+<div class="grid">
+<div class="card"><h3>Time value of money</h3><div class="f">FV = PV (1 + r)ⁿ        PV = FV ÷ (1 + r)ⁿ
+Perpetuity value = payment ÷ r
+Growing perpetuity = D₁ ÷ (r − g)
+Preferred share return = dividend ÷ price</div><p>Higher discount rate → lower present value.</p><p class="ex"><b>e.g.</b> Tk 100 a year forever at 6%: 100 ÷ 0.06 = <b>Tk 1,666.67</b>.</p></div>
+<div class="card"><h3>Ratios</h3><div class="f">Current ratio = current assets ÷ current liabilities
+Quick ratio = (current assets − inventory) ÷ CL
+Cash ratio = cash ÷ current liabilities
+ROE = net income ÷ equity
+ROA = net income ÷ total assets
+Interest coverage = EBIT ÷ interest
+Assets = Debt + Equity</div><p class="ex"><b>e.g.</b> Assets 400, D/E = 1.5 → assets = 2.5 × equity → equity 160; ROE 10% → NI = <b>16</b>.</p></div>
+<div class="card"><h3>Who cares about what</h3><ul><li>30-day supplier → <b>cash ratio</b> (most liquid).</li><li>Can't control expenses → <b>profitability</b> ratios.</li><li><b>Call</b> provision raises the required bond return (helps the issuer). <b>Put</b> and <b>convertible</b> lower it (help the investor).</li><li>Dividend never changes → <b>zero-growth</b> model.</li><li>Interest on interest = CI − SI.</li></ul></div>
+<div class="card"><h3>Banking words to recognise</h3><ul><li><b>NPL</b> = non-performing (classified) loan.</li><li><b>CRR</b> = cash kept with the central bank; <b>SLR</b> = liquid assets kept.</li><li><b>Repo</b> = central bank lends to banks; <b>reverse repo</b> = takes money from banks.</li><li><b>BFIU</b> = anti-money-laundering unit; <b>KYC</b> = know your customer.</li><li><b>RTGS</b> large real-time payments; <b>BEFTN</b> batch transfers; <b>NPSB</b> card/ATM network.</li></ul></div>
+</div>
+</section>
+
+<section id="ratio">
+<h2>Ratio, partnership, mixture ★</h2>
+<div class="grid">
+<div class="card"><h3>Ratio basics</h3><div class="f">a : b = 2 : 3  →  a = 2k, b = 3k
+Share = (your parts ÷ total parts) × total
+Join a:b and b:c → make b the same first</div><p class="ex"><b>e.g.</b> 2 : 3 : 5 of 30 socks → black = 5/10 × 30 = <b>15</b>.</p></div>
+<div class="card"><h3>Partnership</h3><div class="f">Profit share ∝ capital × months</div><p class="ex"><b>e.g.</b> A 50k × 12, B 75k × 8, C 60k × 5 → 600 : 600 : 300. C gets 300/1500 = <b>1/5</b> of the profit.</p></div>
+<div class="card"><h3>Ages</h3><p>Write today's ages with one letter. Add the same number of years to everyone.</p><p class="ex"><b>e.g.</b> 8 yrs ago A = 3 × B; now A = 2B. 2B − 8 = 3(B − 8) → <b>B = 16, A = 32</b>.</p></div>
+<div class="card"><h3>Alligation (mixing two prices or strengths)</h3><div class="f">Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper)</div><p class="ex"><b>e.g.</b> Rice Tk 60 and Tk 75, mixture costs Tk 65: (75 − 65) : (65 − 60) = <b>2 : 1</b>.</p><p class="trap"><b>Trap:</b> if the mixture is SOLD with profit, find its cost first: 78 ÷ 1.2 = 65.</p></div>
+<div class="card"><h3>Adding water or pure stuff</h3><p>Fix the part that does NOT change.</p><p class="ex"><b>e.g.</b> 40 L milk with 10% water → make 20% water. Milk 36 L stays, now 80% → total 45 L → add <b>5 L</b>.</p></div>
+<div class="card"><h3>Take out and replace</h3><div class="f">Left = Original × (1 − x/V)ⁿ</div><p class="ex"><b>e.g.</b> 60 L milk, remove 6 L and replace with water, 3 times: 60 × 0.9³ = <b>43.74 L</b>.</p></div>
+</div>
+</section>
+
+<section id="work">
+<h2>Time and work, pipes ★</h2>
+<div class="grid">
+<div class="card"><h3>The units method (use this)</h3><ol><li>Make the job = LCM of all the days.</li><li>Units per day = job ÷ days for each person.</li><li>Add (or subtract) the daily units.</li><li>Days = job ÷ daily units.</li></ol><p class="ex"><b>e.g.</b> 3, 4, 6 days. Job = 12 units → 4 + 3 + 2 = 9 a day → 12/9 = <b>1⅓ days</b>.</p></div>
+<div class="card"><h3>Pair rates (A+B, B+C, C+A)</h3><p>Add the three pairs = 2 × (A + B + C).</p><p class="ex"><b>e.g.</b> 12, 15, 20 days. Job 60: 5 + 4 + 3 = 12 = 2(A+B+C) → all three 6 a day. A = 6 − 4 = 2 → <b>30 days</b>.</p></div>
+<div class="card"><h3>Pipes and cisterns</h3><p>Filling pipe +, emptying pipe −. Same units method.</p><p class="ex"><b>e.g.</b> 12 h, 15 h fill; 20 h empties. Tank 60: 5 + 4 − 3 = 6 → <b>10 h</b>.</p></div>
+<div class="card"><h3>Men, days, hours</h3><div class="f">M₁ × D₁ × H₁ / W₁ = M₂ × D₂ × H₂ / W₂</div><p class="ex"><b>e.g.</b> 10 men, 15 days. After 5 days 5 join: work left = 150 − 50 = 100 man-days ÷ 15 = 6⅔ → total <b>11⅔ days</b>.</p></div>
+<div class="card"><h3>Efficiency</h3><p>Twice as efficient = half the time. Share the daily work in the efficiency ratio.</p><p class="ex"><b>e.g.</b> A = 2B, together 18 days. A does 2/3 of 1/18 = 1/27 → <b>27 days</b>.</p></div>
+<div class="card"><h3>Wages</h3><p>Pay is shared by WORK done, i.e. daily units × days worked.</p><p class="ex"><b>e.g.</b> A 10 days, B 15 days together for Tk 7,500. Rates 3 : 2 → <b>A 4,500, B 3,000</b>.</p></div>
+</div>
+</section>
+
+<section id="speed">
+<h2>Speed, distance, time ★</h2>
+<div class="grid">
+<div class="card"><h3>Core</h3><div class="f">Distance = Speed × Time
+Average speed = total distance ÷ total time
+Same distance both ways: avg = 2ab ÷ (a + b)</div><p class="ex"><b>e.g.</b> 60 km/h out, 40 back: 2 × 60 × 40 / 100 = <b>48 km/h</b> (not 50).</p></div>
+<div class="card"><h3>Trains</h3><div class="f">Pass a pole/man: distance = train length
+Pass a platform/bridge: train + platform
+Opposite directions: add speeds
+Same direction: subtract speeds
+Two trains passing: length₁ + length₂</div><p class="ex"><b>e.g.</b> Pole in 15 s, 300 m platform in 27 s → 300 m in 12 s = 25 m/s = <b>90 km/h</b>, length = 25 × 15 = <b>375 m</b>.</p></div>
+<div class="card"><h3>Boats and streams</h3><div class="f">Downstream = boat + current
+Upstream   = boat − current
+Boat    = (down + up) ÷ 2
+Current = (down − up) ÷ 2</div><p class="ex"><b>e.g.</b> 30 km down in 2 h (15), 18 km up in 3 h (6) → boat <b>10.5</b>, current <b>4.5</b> km/h.</p></div>
+<div class="card"><h3>Catch-up and meeting</h3><div class="f">Catch-up time = head start ÷ (fast − slow)
+Meeting time = distance apart ÷ (sum of speeds)</div><p class="ex"><b>e.g.</b> Rahim 40 km/h leaves 2 h earlier (80 km ahead); Karim 60 km/h → 80 ÷ 20 = <b>4 h</b>.</p></div>
+<div class="card"><h3>Late and early</h3><p>The two times differ by (late + early).</p><p class="ex"><b>e.g.</b> 5 km/h → 10 min late; 6 km/h → 5 min early. d/5 − d/6 = 15/60 → <b>d = 7.5 km</b>.</p></div>
+<div class="card"><h3>Speed up, save time</h3><p>Speed × 5/4 → time × 4/5 (saves 1/5 of the time).</p><p class="ex"><b>e.g.</b> 25% faster saved 1 hour → usual time = <b>5 hours</b>.</p></div>
+</div>
+</section>
+
+<section id="alg">
+<h2>Algebra quick kit</h2>
+<div class="grid">
+<div class="card"><h3>Identities</h3><div class="f">(a + b)² = a² + 2ab + b²
+(a − b)² = a² − 2ab + b²
+a² − b² = (a + b)(a − b)
+(a + b)³ = a³ + b³ + 3ab(a + b)
+x² + 1/x² = (x + 1/x)² − 2
+x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x)</div></div>
+<div class="card"><h3>Equations from words</h3><ol><li>"Let the number be x."</li><li>Turn each sentence into an equation ("ATQ" = according to the question).</li><li>Solve, then check by putting the answer back.</li></ol><p class="ex"><b>e.g.</b> Camera + case = 120, camera = case + 100 → x + x + 100 = 120 → case 10, camera <b>110</b>.</p></div>
+<div class="card"><h3>Indices and factors</h3><div class="f">aᵐ × aⁿ = aᵐ⁺ⁿ   aᵐ ÷ aⁿ = aᵐ⁻ⁿ   (aᵐ)ⁿ = aᵐⁿ
+Write all numbers in one base: 4 = 2², 8 = 2³, 27 = 3³
+(x − a) is a factor → put x = a, result = 0</div></div>
+<div class="card"><h3>Inequalities</h3><ul><li>Multiply or divide by a negative → flip the sign.</li><li>(x − a)(x − b) &lt; 0 means between a and b.</li><li>Test with a number to be sure.</li></ul></div>
+<div class="card"><h3>Mean and median</h3><ul><li>Mean = total ÷ count. Turn averages into totals.</li><li>Median: sort first; with an even count, average the middle two.</li><li>New person joins and average rises by d: their value = old average + d × new count.</li></ul></div>
+<div class="card"><h3>Straight-line patterns</h3><p>If y rises by the same step each time: y = step × x + c. Find c from the first pair.</p><p class="ex"><b>e.g.</b> S: 2, 5, 8, 11 → S = 3R − 1.</p></div>
+</div>
+</section>
+
+<section id="geo">
+<h2>Geometry and mensuration</h2>
+<div class="grid">
+<div class="card"><h3>Areas and perimeters</h3><div class="f">Rectangle: A = l × b,  P = 2(l + b),  diagonal = √(l² + b²)
+Square: A = a²,  diagonal = a√2  (diag² = 2 × area)
+Triangle: A = ½ × base × height
+Equilateral: A = (√3/4) a²
+Trapezium: A = ½ (sum of parallel sides) × h
+Circle: A = πr², C = 2πr  (π = 22/7)
+Sector: (angle/360) × πr²</div></div>
+<div class="card"><h3>Pythagoras</h3><div class="f">a² + b² = c²
+Triples: 3-4-5, 5-12-13, 8-15-17, 7-24-25 (and multiples)</div><p>Chord: half-chord² = r² − (distance from centre)².</p></div>
+<div class="card"><h3>Solids</h3><div class="f">Cuboid V = l × b × h
+Cube V = a³
+Cylinder V = πr²h,  curved area = 2πrh
+Cone V = ⅓πr²h
+Sphere V = (4/3)πr³</div><p>Melting or pouring keeps the VOLUME the same.</p></div>
+<div class="card"><h3>Path around a rectangle</h3><p>Path width w adds 2w to each side: outer area − inner area.</p><p class="ex"><b>e.g.</b> 30 × 20 with 3 m path: 36 × 26 − 600 = <b>336 m²</b>.</p></div>
+<div class="card"><h3>Lines on a grid</h3><div class="f">Distance = √((x₂−x₁)² + (y₂−y₁)²)
+Slope = (y₂ − y₁) ÷ (x₂ − x₁)
+Through origin: y = mx.  Parallel lines: same slope</div></div>
+<div class="card"><h3>Area changes</h3><p>Both sides +20% → 1.2 × 1.2 = 1.44 → area <b>+44%</b>.</p></div>
+</div>
+</section>
+
+<section id="prob">
+<h2>Counting and probability</h2>
+<div class="grid">
+<div class="card"><h3>Formulas</h3><div class="f">nPr = n!/(n−r)!   (order matters)
+nCr = n!/(r!(n−r)!) (just choosing)
+Arrangements with repeats: n!/(p! q! …)
+P(event) = favourable ÷ total
+P(at least one) = 1 − P(none)</div><p class="ex"><b>e.g.</b> C(10,5) = 252; C(6,5) = 6.</p></div>
+<div class="card"><h3>"At least one of each"</h3><p>Total choices − the bad cases.</p><p class="ex"><b>e.g.</b> 5 books from 4 paperbacks + 6 hardbacks, at least one of each: 252 − 6 = <b>246</b>.</p></div>
+<div class="card"><h3>Dice and cards</h3><ul><li>Two dice: 36 outcomes. Sum 7 has 6 ways (most likely).</li><li>Deck: 52 cards, 4 suits of 13, 12 face cards.</li></ul></div>
+</div>
+</section>
+
+<section id="iq">
+<h2>IQ and puzzle techniques (MCQ)</h2>
+<div class="grid">
+<div class="card"><h3>Number series</h3><ol><li>Write the gaps. Same gap? Growing gap?</li><li>Try ×, then squares/cubes (±1).</li><li>Up-and-down series: split into odd and even positions, or groups of three.</li></ol><p class="ex"><b>e.g.</b> 8, 11, 21, 15, 18, 21, 22, ? → groups (8,11,21)(15,18,21)(22,<b>25,21</b>).</p></div>
+<div class="card"><h3>Letter codes</h3><div class="f">A=1 … Z=26.  Reverse value = 27 − position.
+E=5, J=10, O=15, T=20, Y=25 (landmarks)</div><p>Write the word and its code one above the other; find the shift or the swap.</p></div>
+<div class="card"><h3>Seating and order puzzles</h3><ol><li>Draw the slots.</li><li>Place the FIXED item first ("X is at one end", "P on Tuesday").</li><li>Then blocks ("X next to Y"), then chains ("A before B").</li><li>List every arrangement that works; then answer.</li></ol><p class="trap"><b>Trap:</b> "before" is not "immediately before"; "either before or after" allows both orders.</p></div>
+<div class="card"><h3>Heights, ages, relations</h3><p>Build ONE line: tallest → shortest. Ignore clues about other things (age in a height question).</p><p>Read relations from the far end: "my father's father's only son" = my father.</p></div>
+<div class="card"><h3>Trick questions</h3><p>Read where the data comes from. "300 names from the phone directory: how many have unlisted numbers?" → <b>none</b>.</p></div>
+<div class="card"><h3>Critical reasoning</h3><ul><li>Split: evidence → conclusion. Find the gap.</li><li>Weaken: another cause. Strengthen: a comparison group.</li><li>Assumption: negate it; if the argument breaks, it's the answer.</li><li>Averages: overall below both groups → someone earns less.</li></ul></div>
+</div>
+</section>
+
+<section id="wm">
+<h2>How to lay out a written maths answer</h2>
+<p>Examiners mark the steps. Copy this shape every time.</p>
+<div class="sheet">Solution:
+Let the sum be Tk P and the rate r% per year.
+
+Given, amount after 2 years = Tk 6,050
+       amount after 3 years = Tk 6,655
+
+Interest in the 3rd year = 6,655 − 6,050 = Tk 605
+∴ Rate = 605/6,050 × 100 = 10%
+
+ATQ, P (1 + 10/100)² = 6,050
+Or,  P × 1.21 = 6,050
+Or,  P = 6,050 ÷ 1.21
+∴    P = 5,000
+
+<u>Ans: Sum = Tk 5,000; rate = 10% per year.</u></div>
+<div class="grid">
+<div class="card"><h3>Rules for full marks</h3><ul><li>Start with "Let …" and name every unknown.</li><li>Write the formula before putting numbers in.</li><li>One step per line ("Or, …"). Never skip the equation line.</li><li>Units on the answer. Underline or box it.</li><li>Quick check at the end (put the answer back) if time allows.</li></ul></div>
+<div class="card"><h3>8-minute routine</h3><ol><li>1 min: read twice, underline numbers, decide the chapter.</li><li>1 min: write "Let …" and the formula.</li><li>5 min: solve line by line.</li><li>1 min: check and write the answer line.</li></ol></div>
+</div>
+</section>
+
+<section id="writing">
+<h2>Essay, letter, translation, paragraph</h2>
+<div class="grid">
+<div class="card"><h3>Focus or essay (25 marks)</h3><ol><li><b>Title.</b></li><li><b>Introduction</b> (3–4 lines): define the topic and why it matters to Bangladesh now.</li><li><b>Current situation</b> with one or two facts you are sure of.</li><li><b>Causes or benefits</b> under a heading.</li><li><b>Problems / challenges</b> under a heading.</li><li><b>Recommendations</b>: 3–4 numbered points.</li><li><b>Conclusion</b> (2–3 lines).</li></ol><p class="trap"><b>Tip:</b> headings make it look organised and are quicker to write.</p></div>
+<div class="card"><h3>Argument (agree / disagree / both views)</h3><ol><li>Introduce the issue and state your side in the first paragraph.</li><li>Reason 1 + example.</li><li>Reason 2 + example.</li><li>"Some argue that … However, …" (answer the other side).</li><li>Conclusion that repeats your side in new words.</li></ol><p>For "discuss both views": one paragraph each side, then your balanced opinion.</p></div>
+<div class="card"><h3>Bank letter (15 marks)</h3><div class="f">Date: 18 December 2026
+Ref: MTB/Branch/CRD/2026/0123
+To
+Mr. ……, Proprietor, ……
+Address ……
+Subject: Final reminder for repayment of
+         overdue loan (A/C No. ……)
+Dear Sir,
+Para 1: refer to the loan / facts.
+Para 2: what is overdue, earlier reminders.
+Para 3: what you must do by a deadline;
+        what happens otherwise.
+Para 4: offer help, contact details.
+Yours sincerely,
+(Name) Officer, …… Branch, Mutual Trust Bank PLC</div><p>Consequences to mention politely: penal interest, loan classification, report to the CIB, legal action.</p></div>
+<div class="card"><h3>Translation Bangla → English (20 marks)</h3><ul><li>Translate the meaning, not word by word.</li><li>Keep the tense of each sentence; get numbers exactly right.</li><li>Short, clear sentences beat long ones.</li><li>Useful terms: খেলাপি ঋণ = default loan; নীতি সুদহার = policy rate; মূল্যস্ফীতি = inflation; প্রবাসী আয় = remittance; বৈদেশিক মুদ্রার রিজার্ভ = foreign exchange reserves; সুশাসন = good governance; আর্থিক অন্তর্ভুক্তি = financial inclusion; অর্থপাচার = money laundering.</li></ul></div>
+<div class="card"><h3>Paragraph from given words (15 marks)</h3><ul><li>Give it a title.</li><li>Group the words into 3 ideas (economy, infrastructure, people) and write in that order.</li><li>Use EVERY word; underline each.</li><li>180–220 words.</li></ul></div>
+<div class="card"><h3>Useful phrases</h3><ul><li>"In recent years, Bangladesh has witnessed …"</li><li>"This is largely due to …"</li><li>"On the other hand, …" / "Nevertheless, …"</li><li>"To address this, the following steps are essential: …"</li><li>"In conclusion, …"</li></ul></div>
+<div class="card"><h3>Likely focus topics (2026 list)</h3><p>Shariah banking · money laundering · banking and the economy · good governance · NPLs · commercial banks and sustainable development · life of a job seeker · IT in banking · motivation · globalisation · global warming · punctuality · an ideal person.</p><p>One structure fits all: definition → situation in Bangladesh → causes/benefits → problems → solutions → conclusion.</p></div>
+</div>
+</section>
+
+<section id="eng">
+<h2>English rules that keep coming up (MCQ)</h2>
+<div class="grid">
+<div class="card"><h3>Agreement</h3><ul><li>"One of the …" + plural noun; "Not one / each / every one" → singular verb.</li><li>"The number of" → singular; "a number of" → plural.</li><li>"As well as / along with / together with" don't make it plural.</li><li>Neither … nor → verb agrees with the nearer subject.</li><li>Information, advice, furniture, equipment: no plural.</li></ul></div>
+<div class="card"><h3>Fixed pairs</h3><p>lead to · a yield of · pore over · inquiry into · apologise to (person) for (thing) · welcome to · lack of · result in · congratulate on · prefer A to B · senior/junior to · hardly … when · no sooner … than · discuss / emphasise (no "about/on") · since (a start point) vs for (a length of time).</p></div>
+<div class="card"><h3>Forms</h3><ul><li>lie (rest), lay (put something); rise–rose–risen (no object), raise (needs object).</li><li>After a preposition or "look forward to": -ing.</li><li>"It is I who …" (formal). After "between": me, him.</li><li>much + uncountable (money, traffic), many + countable.</li><li>"If I had known …, I would have …" (never "would" in the if-part).</li></ul></div>
+</div>
+</section>
+
+<section id="last">
+<h2>Last check before you leave</h2>
+<div class="grid">
+<div class="card"><h3>Bring</h3><ul><li>Admit card and ID.</li><li>2–3 pens, pencil, eraser.</li><li>Watch (check if calculators are allowed; assume not).</li></ul></div>
+<div class="card"><h3>Five formulas to say out loud now</h3><ol><li>A = P(1 + r/100)ⁿ; half-yearly: r/2, 2n.</li><li>I = Prt/100.</li><li>Profit % on cost; SP = CP(1 + p).</li><li>Job = LCM units; days = job ÷ daily units.</li><li>Avg speed = 2ab/(a + b); trains add or subtract speeds.</li></ol></div>
+<div class="card"><h3>In the hall</h3><ul><li>Easy questions first; mark and return.</li><li>Every written maths answer: Let → formula → steps → underlined answer.</li><li>Essay: plan headings first, then write.</li><li>Leave 2 minutes to check names, units and spelling.</li></ul></div>
+</div>
+<p>You've got this. Breathe, read each question twice, and write every step.</p>
+</section>
+
+</div></main>
+</body>
+</html>
